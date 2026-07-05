@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codesense"
+version = "0.1.0"
+description = "A local conversational RAG for codebases"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "click",
+    "requests"
+    # You can add "chromadb", "voyageai", "tree-sitter" here when you are ready
+]
+
+# This automatically registers your CLI command globally!
+[project.scripts]
+codesense = "codesense.cli:main"
+
+# Tells Python to auto-discover packages in the root directory
+[tool.setuptools.packages.find]

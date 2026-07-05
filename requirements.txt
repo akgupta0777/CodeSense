@@ -1,0 +1,6 @@
+tree-sitter
+tree-sitter-python
+voyageai
+chromadb
+google-genai
+fastapi
