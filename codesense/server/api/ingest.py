@@ -5,6 +5,7 @@ from pathlib import Path
 from fastapi import APIRouter
 from fastapi import HTTPException, status
 from codesense.utils.logger import get_logger
+from codesense.core.ingestion import ingest_codebase
 
 logger = get_logger("Ingestion Router")
 router = APIRouter(tags=["Ingestion"])
@@ -14,15 +15,19 @@ GIT_URL_PATTERN = re.compile(
 )
 
 @router.post("/ingest")
-def ingest_codebase(request:dict):
+def ingest(request:dict):
     print(request)
-    return validate_request(request)
+    validation_result = validate_request(request)
+    if validation_result.get("error"):
+        raise HTTPException(status_code=validation_result["status_code"],detail = validation_result["error"])
+    path = request.get("path").strip()
+    ingest_codebase(path)
+    return validation_result
 
 def validate_request(request:dict):
     path = request.get("path").strip()
     type = request.get("type").strip()
-    path_validation_result = validate_path(path, type)
-    return path_validation_result
+    return validate_path(path, type)
 
 def validate_path(path:str, type:str):
     result = None
@@ -35,14 +40,12 @@ def validate_path(path:str, type:str):
     else:
         return {
             "is_valid":False,
+            "status_code": status.HTTP_400_BAD_REQUEST,
             "type": "Unknown",
             "path": path,
             "error":"The path provided is neither a valid, readable local directory nor an accessible Git repository."
         }
-    
-    if result.get("error"):
-        raise HTTPException(status.HTTP_400_BAD_REQUEST,detail = result["error"])
-    
+
     return result
 
 def is_valid_directory_path(path:str):
@@ -53,6 +56,7 @@ def is_valid_directory_path(path:str):
         if not path.exists() or not path.is_dir():
             return {
                 "is_valid":False,
+                "status_code":status.HTTP_404_NOT_FOUND,
                 "type": "Directory",
                 "path": path,
                 "error": "The given path either doesn't exist or is invalid"
@@ -62,6 +66,7 @@ def is_valid_directory_path(path:str):
         if not os.access(path, os.R_OK):
             return {
                 "is_valid":False,
+                "status_code":status.HTTP_400_BAD_REQUEST,
                 "type": "Directory",
                 "path": path,
                 "error": "Codesense doesn't have read permissions to the directory."
@@ -77,6 +82,7 @@ def is_valid_directory_path(path:str):
         logger.error("Exception occurred while validation local directory %s", path, exc_info=True)
         return {
             "is_valid":False,
+            "status_code":status.HTTP_400_BAD_REQUEST,
             "type": "Directory",
             "path": path,
             "error": f"Invalid Directory Path {exception.__cause__}"
@@ -86,6 +92,7 @@ def is_git_repo_url(url:str):
     if not GIT_URL_PATTERN.match(url):
         return {
             "is_valid":False,
+            "status_code":status.HTTP_400_BAD_REQUEST,
             "type": "Git",
             "path": url,
             "error": f"Invalid github repository URL"
@@ -102,6 +109,7 @@ def is_git_repo_url(url:str):
         return_code = result.returncode
         return {
             "is_valid":return_code==0,
+            "status_code": status.HTTP_200_OK if return_code==0 else status.HTTP_404_NOT_FOUND,
             "type": "Git",
             "path": url,
             "error": None if return_code==0 else "Git repository doesn't exist."
@@ -110,6 +118,7 @@ def is_git_repo_url(url:str):
         logger.error("Exception occurred while validating git repo url %s", url, exc_info=True)
         return {
             "is_valid":False,
+            "status_code":status.HTTP_400_BAD_REQUEST,
             "type": "Git",
             "path": url,
             "error": f"Invalid github repository url {exception.__cause__}"

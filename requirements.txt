@@ -4,3 +4,4 @@ voyageai
 chromadb
 google-genai
 fastapi
+pathspec

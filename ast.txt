@@ -1,0 +1,1501 @@
+node: 'module' | text: '"""The public CodeRAG facad...' | range: <Point row=0, column=0> -> <Point row=155, column=0>
+  node: 'expression_statement' | text: '"""The public CodeRAG facad...' | range: <Point row=0, column=0> -> <Point row=5, column=3>
+    node: 'string' | text: '"""The public CodeRAG facad...' | range: <Point row=0, column=0> -> <Point row=5, column=3>
+      node: 'string_start' | text: '"""' | range: <Point row=0, column=0> -> <Point row=0, column=3>
+      node: 'string_content' | text: 'The public CodeRAG facade —...' | range: <Point row=0, column=3> -> <Point row=5, column=0>
+      node: 'string_end' | text: '"""' | range: <Point row=5, column=0> -> <Point row=5, column=3>
+  node: 'future_import_statement' | text: 'from __future__ import anno...' | range: <Point row=7, column=0> -> <Point row=7, column=34>
+    node: 'from' | text: 'from' | range: <Point row=7, column=0> -> <Point row=7, column=4>
+    node: '__future__' | text: '__future__' | range: <Point row=7, column=5> -> <Point row=7, column=15>
+    node: 'import' | text: 'import' | range: <Point row=7, column=16> -> <Point row=7, column=22>
+    node: 'dotted_name' | text: 'annotations' | range: <Point row=7, column=23> -> <Point row=7, column=34>
+      node: 'identifier' | text: 'annotations' | range: <Point row=7, column=23> -> <Point row=7, column=34>
+  node: 'import_statement' | text: 'import logging' | range: <Point row=9, column=0> -> <Point row=9, column=14>
+    node: 'import' | text: 'import' | range: <Point row=9, column=0> -> <Point row=9, column=6>
+    node: 'dotted_name' | text: 'logging' | range: <Point row=9, column=7> -> <Point row=9, column=14>
+      node: 'identifier' | text: 'logging' | range: <Point row=9, column=7> -> <Point row=9, column=14>
+  node: 'import_from_statement' | text: 'from pathlib import Path' | range: <Point row=10, column=0> -> <Point row=10, column=24>
+    node: 'from' | text: 'from' | range: <Point row=10, column=0> -> <Point row=10, column=4>
+    node: 'dotted_name' | text: 'pathlib' | range: <Point row=10, column=5> -> <Point row=10, column=12>
+      node: 'identifier' | text: 'pathlib' | range: <Point row=10, column=5> -> <Point row=10, column=12>
+    node: 'import' | text: 'import' | range: <Point row=10, column=13> -> <Point row=10, column=19>
+    node: 'dotted_name' | text: 'Path' | range: <Point row=10, column=20> -> <Point row=10, column=24>
+      node: 'identifier' | text: 'Path' | range: <Point row=10, column=20> -> <Point row=10, column=24>
+  node: 'import_from_statement' | text: 'from typing import TYPE_CHE...' | range: <Point row=11, column=0> -> <Point row=11, column=55>
+    node: 'from' | text: 'from' | range: <Point row=11, column=0> -> <Point row=11, column=4>
+    node: 'dotted_name' | text: 'typing' | range: <Point row=11, column=5> -> <Point row=11, column=11>
+      node: 'identifier' | text: 'typing' | range: <Point row=11, column=5> -> <Point row=11, column=11>
+    node: 'import' | text: 'import' | range: <Point row=11, column=12> -> <Point row=11, column=18>
+    node: 'dotted_name' | text: 'TYPE_CHECKING' | range: <Point row=11, column=19> -> <Point row=11, column=32>
+      node: 'identifier' | text: 'TYPE_CHECKING' | range: <Point row=11, column=19> -> <Point row=11, column=32>
+    node: ',' | text: ',' | range: <Point row=11, column=32> -> <Point row=11, column=33>
+    node: 'dotted_name' | text: 'List' | range: <Point row=11, column=34> -> <Point row=11, column=38>
+      node: 'identifier' | text: 'List' | range: <Point row=11, column=34> -> <Point row=11, column=38>
+    node: ',' | text: ',' | range: <Point row=11, column=38> -> <Point row=11, column=39>
+    node: 'dotted_name' | text: 'Optional' | range: <Point row=11, column=40> -> <Point row=11, column=48>
+      node: 'identifier' | text: 'Optional' | range: <Point row=11, column=40> -> <Point row=11, column=48>
+    node: ',' | text: ',' | range: <Point row=11, column=48> -> <Point row=11, column=49>
+    node: 'dotted_name' | text: 'Union' | range: <Point row=11, column=50> -> <Point row=11, column=55>
+      node: 'identifier' | text: 'Union' | range: <Point row=11, column=50> -> <Point row=11, column=55>
+  node: 'import_from_statement' | text: 'from coderag.config import ...' | range: <Point row=13, column=0> -> <Point row=13, column=33>
+    node: 'from' | text: 'from' | range: <Point row=13, column=0> -> <Point row=13, column=4>
+    node: 'dotted_name' | text: 'coderag.config' | range: <Point row=13, column=5> -> <Point row=13, column=19>
+      node: 'identifier' | text: 'coderag' | range: <Point row=13, column=5> -> <Point row=13, column=12>
+      node: '.' | text: '.' | range: <Point row=13, column=12> -> <Point row=13, column=13>
+      node: 'identifier' | text: 'config' | range: <Point row=13, column=13> -> <Point row=13, column=19>
+    node: 'import' | text: 'import' | range: <Point row=13, column=20> -> <Point row=13, column=26>
+    node: 'dotted_name' | text: 'Config' | range: <Point row=13, column=27> -> <Point row=13, column=33>
+      node: 'identifier' | text: 'Config' | range: <Point row=13, column=27> -> <Point row=13, column=33>
+  node: 'import_from_statement' | text: 'from coderag.types import I...' | range: <Point row=14, column=0> -> <Point row=14, column=47>
+    node: 'from' | text: 'from' | range: <Point row=14, column=0> -> <Point row=14, column=4>
+    node: 'dotted_name' | text: 'coderag.types' | range: <Point row=14, column=5> -> <Point row=14, column=18>
+      node: 'identifier' | text: 'coderag' | range: <Point row=14, column=5> -> <Point row=14, column=12>
+      node: '.' | text: '.' | range: <Point row=14, column=12> -> <Point row=14, column=13>
+      node: 'identifier' | text: 'types' | range: <Point row=14, column=13> -> <Point row=14, column=18>
+    node: 'import' | text: 'import' | range: <Point row=14, column=19> -> <Point row=14, column=25>
+    node: 'dotted_name' | text: 'IndexStats' | range: <Point row=14, column=26> -> <Point row=14, column=36>
+      node: 'identifier' | text: 'IndexStats' | range: <Point row=14, column=26> -> <Point row=14, column=36>
+    node: ',' | text: ',' | range: <Point row=14, column=36> -> <Point row=14, column=37>
+    node: 'dotted_name' | text: 'SearchHit' | range: <Point row=14, column=38> -> <Point row=14, column=47>
+      node: 'identifier' | text: 'SearchHit' | range: <Point row=14, column=38> -> <Point row=14, column=47>
+  node: 'if_statement' | text: 'if TYPE_CHECKING:  # avoid ...' | range: <Point row=16, column=0> -> <Point row=21, column=59>
+    node: 'if' | text: 'if' | range: <Point row=16, column=0> -> <Point row=16, column=2>
+    node: 'identifier' | text: 'TYPE_CHECKING' | range: <Point row=16, column=3> -> <Point row=16, column=16>
+    node: ':' | text: ':' | range: <Point row=16, column=16> -> <Point row=16, column=17>
+    node: 'comment' | text: '# avoid import-time cost / ...' | range: <Point row=16, column=19> -> <Point row=16, column=53>
+    node: 'block' | text: 'from coderag.embeddings imp...' | range: <Point row=17, column=4> -> <Point row=21, column=59>
+      node: 'import_from_statement' | text: 'from coderag.embeddings imp...' | range: <Point row=17, column=4> -> <Point row=17, column=52>
+        node: 'from' | text: 'from' | range: <Point row=17, column=4> -> <Point row=17, column=8>
+        node: 'dotted_name' | text: 'coderag.embeddings' | range: <Point row=17, column=9> -> <Point row=17, column=27>
+          node: 'identifier' | text: 'coderag' | range: <Point row=17, column=9> -> <Point row=17, column=16>
+          node: '.' | text: '.' | range: <Point row=17, column=16> -> <Point row=17, column=17>
+          node: 'identifier' | text: 'embeddings' | range: <Point row=17, column=17> -> <Point row=17, column=27>
+        node: 'import' | text: 'import' | range: <Point row=17, column=28> -> <Point row=17, column=34>
+        node: 'dotted_name' | text: 'EmbeddingProvider' | range: <Point row=17, column=35> -> <Point row=17, column=52>
+          node: 'identifier' | text: 'EmbeddingProvider' | range: <Point row=17, column=35> -> <Point row=17, column=52>
+      node: 'import_from_statement' | text: 'from coderag.indexer import...' | range: <Point row=18, column=4> -> <Point row=18, column=39>
+        node: 'from' | text: 'from' | range: <Point row=18, column=4> -> <Point row=18, column=8>
+        node: 'dotted_name' | text: 'coderag.indexer' | range: <Point row=18, column=9> -> <Point row=18, column=24>
+          node: 'identifier' | text: 'coderag' | range: <Point row=18, column=9> -> <Point row=18, column=16>
+          node: '.' | text: '.' | range: <Point row=18, column=16> -> <Point row=18, column=17>
+          node: 'identifier' | text: 'indexer' | range: <Point row=18, column=17> -> <Point row=18, column=24>
+        node: 'import' | text: 'import' | range: <Point row=18, column=25> -> <Point row=18, column=31>
+        node: 'dotted_name' | text: 'Indexer' | range: <Point row=18, column=32> -> <Point row=18, column=39>
+          node: 'identifier' | text: 'Indexer' | range: <Point row=18, column=32> -> <Point row=18, column=39>
+      node: 'import_from_statement' | text: 'from coderag.retrieval.sear...' | range: <Point row=19, column=4> -> <Point row=19, column=55>
+        node: 'from' | text: 'from' | range: <Point row=19, column=4> -> <Point row=19, column=8>
+        node: 'dotted_name' | text: 'coderag.retrieval.search' | range: <Point row=19, column=9> -> <Point row=19, column=33>
+          node: 'identifier' | text: 'coderag' | range: <Point row=19, column=9> -> <Point row=19, column=16>
+          node: '.' | text: '.' | range: <Point row=19, column=16> -> <Point row=19, column=17>
+          node: 'identifier' | text: 'retrieval' | range: <Point row=19, column=17> -> <Point row=19, column=26>
+          node: '.' | text: '.' | range: <Point row=19, column=26> -> <Point row=19, column=27>
+          node: 'identifier' | text: 'search' | range: <Point row=19, column=27> -> <Point row=19, column=33>
+        node: 'import' | text: 'import' | range: <Point row=19, column=34> -> <Point row=19, column=40>
+        node: 'dotted_name' | text: 'HybridSearcher' | range: <Point row=19, column=41> -> <Point row=19, column=55>
+          node: 'identifier' | text: 'HybridSearcher' | range: <Point row=19, column=41> -> <Point row=19, column=55>
+      node: 'import_from_statement' | text: 'from coderag.store.sqlite_s...' | range: <Point row=20, column=4> -> <Point row=20, column=54>
+        node: 'from' | text: 'from' | range: <Point row=20, column=4> -> <Point row=20, column=8>
+        node: 'dotted_name' | text: 'coderag.store.sqlite_store' | range: <Point row=20, column=9> -> <Point row=20, column=35>
+          node: 'identifier' | text: 'coderag' | range: <Point row=20, column=9> -> <Point row=20, column=16>
+          node: '.' | text: '.' | range: <Point row=20, column=16> -> <Point row=20, column=17>
+          node: 'identifier' | text: 'store' | range: <Point row=20, column=17> -> <Point row=20, column=22>
+          node: '.' | text: '.' | range: <Point row=20, column=22> -> <Point row=20, column=23>
+          node: 'identifier' | text: 'sqlite_store' | range: <Point row=20, column=23> -> <Point row=20, column=35>
+        node: 'import' | text: 'import' | range: <Point row=20, column=36> -> <Point row=20, column=42>
+        node: 'dotted_name' | text: 'SQLiteStore' | range: <Point row=20, column=43> -> <Point row=20, column=54>
+          node: 'identifier' | text: 'SQLiteStore' | range: <Point row=20, column=43> -> <Point row=20, column=54>
+      node: 'import_from_statement' | text: 'from coderag.store.vector_i...' | range: <Point row=21, column=4> -> <Point row=21, column=59>
+        node: 'from' | text: 'from' | range: <Point row=21, column=4> -> <Point row=21, column=8>
+        node: 'dotted_name' | text: 'coderag.store.vector_index' | range: <Point row=21, column=9> -> <Point row=21, column=35>
+          node: 'identifier' | text: 'coderag' | range: <Point row=21, column=9> -> <Point row=21, column=16>
+          node: '.' | text: '.' | range: <Point row=21, column=16> -> <Point row=21, column=17>
+          node: 'identifier' | text: 'store' | range: <Point row=21, column=17> -> <Point row=21, column=22>
+          node: '.' | text: '.' | range: <Point row=21, column=22> -> <Point row=21, column=23>
+          node: 'identifier' | text: 'vector_index' | range: <Point row=21, column=23> -> <Point row=21, column=35>
+        node: 'import' | text: 'import' | range: <Point row=21, column=36> -> <Point row=21, column=42>
+        node: 'dotted_name' | text: 'FaissVectorIndex' | range: <Point row=21, column=43> -> <Point row=21, column=59>
+          node: 'identifier' | text: 'FaissVectorIndex' | range: <Point row=21, column=43> -> <Point row=21, column=59>
+  node: 'expression_statement' | text: 'logger = logging.getLogger(...' | range: <Point row=23, column=0> -> <Point row=23, column=36>
+    node: 'assignment' | text: 'logger = logging.getLogger(...' | range: <Point row=23, column=0> -> <Point row=23, column=36>
+      node: 'identifier' | text: 'logger' | range: <Point row=23, column=0> -> <Point row=23, column=6>
+      node: '=' | text: '=' | range: <Point row=23, column=7> -> <Point row=23, column=8>
+      node: 'call' | text: 'logging.getLogger(__name__)' | range: <Point row=23, column=9> -> <Point row=23, column=36>
+        node: 'attribute' | text: 'logging.getLogger' | range: <Point row=23, column=9> -> <Point row=23, column=26>
+          node: 'identifier' | text: 'logging' | range: <Point row=23, column=9> -> <Point row=23, column=16>
+          node: '.' | text: '.' | range: <Point row=23, column=16> -> <Point row=23, column=17>
+          node: 'identifier' | text: 'getLogger' | range: <Point row=23, column=17> -> <Point row=23, column=26>
+        node: 'argument_list' | text: '(__name__)' | range: <Point row=23, column=26> -> <Point row=23, column=36>
+          node: '(' | text: '(' | range: <Point row=23, column=26> -> <Point row=23, column=27>
+          node: 'identifier' | text: '__name__' | range: <Point row=23, column=27> -> <Point row=23, column=35>
+          node: ')' | text: ')' | range: <Point row=23, column=35> -> <Point row=23, column=36>
+  node: 'class_definition' | text: 'class CodeRAG:\n    """Hig...' | range: <Point row=26, column=0> -> <Point row=154, column=30>
+    node: 'class' | text: 'class' | range: <Point row=26, column=0> -> <Point row=26, column=5>
+    node: 'identifier' | text: 'CodeRAG' | range: <Point row=26, column=6> -> <Point row=26, column=13>
+    node: ':' | text: ':' | range: <Point row=26, column=13> -> <Point row=26, column=14>
+    node: 'block' | text: '"""High-level entry point f...' | range: <Point row=27, column=4> -> <Point row=154, column=30>
+      node: 'expression_statement' | text: '"""High-level entry point f...' | range: <Point row=27, column=4> -> <Point row=27, column=71>
+        node: 'string' | text: '"""High-level entry point f...' | range: <Point row=27, column=4> -> <Point row=27, column=71>
+          node: 'string_start' | text: '"""' | range: <Point row=27, column=4> -> <Point row=27, column=7>
+          node: 'string_content' | text: 'High-level entry point for ...' | range: <Point row=27, column=7> -> <Point row=27, column=68>
+          node: 'string_end' | text: '"""' | range: <Point row=27, column=68> -> <Point row=27, column=71>
+      node: 'function_definition' | text: 'def __init__(self, config: ...' | range: <Point row=29, column=4> -> <Point row=35, column=57>
+        node: 'def' | text: 'def' | range: <Point row=29, column=4> -> <Point row=29, column=7>
+        node: 'identifier' | text: '__init__' | range: <Point row=29, column=8> -> <Point row=29, column=16>
+        node: 'parameters' | text: '(self, config: Optional[Con...' | range: <Point row=29, column=16> -> <Point row=29, column=55>
+          node: '(' | text: '(' | range: <Point row=29, column=16> -> <Point row=29, column=17>
+          node: 'identifier' | text: 'self' | range: <Point row=29, column=17> -> <Point row=29, column=21>
+          node: ',' | text: ',' | range: <Point row=29, column=21> -> <Point row=29, column=22>
+          node: 'typed_default_parameter' | text: 'config: Optional[Config] = ...' | range: <Point row=29, column=23> -> <Point row=29, column=54>
+            node: 'identifier' | text: 'config' | range: <Point row=29, column=23> -> <Point row=29, column=29>
+            node: ':' | text: ':' | range: <Point row=29, column=29> -> <Point row=29, column=30>
+            node: 'type' | text: 'Optional[Config]' | range: <Point row=29, column=31> -> <Point row=29, column=47>
+              node: 'generic_type' | text: 'Optional[Config]' | range: <Point row=29, column=31> -> <Point row=29, column=47>
+                node: 'identifier' | text: 'Optional' | range: <Point row=29, column=31> -> <Point row=29, column=39>
+                node: 'type_parameter' | text: '[Config]' | range: <Point row=29, column=39> -> <Point row=29, column=47>
+                  node: '[' | text: '[' | range: <Point row=29, column=39> -> <Point row=29, column=40>
+                  node: 'type' | text: 'Config' | range: <Point row=29, column=40> -> <Point row=29, column=46>
+                    node: 'identifier' | text: 'Config' | range: <Point row=29, column=40> -> <Point row=29, column=46>
+                  node: ']' | text: ']' | range: <Point row=29, column=46> -> <Point row=29, column=47>
+            node: '=' | text: '=' | range: <Point row=29, column=48> -> <Point row=29, column=49>
+            node: 'none' | text: 'None' | range: <Point row=29, column=50> -> <Point row=29, column=54>
+          node: ')' | text: ')' | range: <Point row=29, column=54> -> <Point row=29, column=55>
+        node: '->' | text: '->' | range: <Point row=29, column=56> -> <Point row=29, column=58>
+        node: 'type' | text: 'None' | range: <Point row=29, column=59> -> <Point row=29, column=63>
+          node: 'none' | text: 'None' | range: <Point row=29, column=59> -> <Point row=29, column=63>
+        node: ':' | text: ':' | range: <Point row=29, column=63> -> <Point row=29, column=64>
+        node: 'block' | text: 'self.config = config or Con...' | range: <Point row=30, column=8> -> <Point row=35, column=57>
+          node: 'expression_statement' | text: 'self.config = config or Con...' | range: <Point row=30, column=8> -> <Point row=30, column=49>
+            node: 'assignment' | text: 'self.config = config or Con...' | range: <Point row=30, column=8> -> <Point row=30, column=49>
+              node: 'attribute' | text: 'self.config' | range: <Point row=30, column=8> -> <Point row=30, column=19>
+                node: 'identifier' | text: 'self' | range: <Point row=30, column=8> -> <Point row=30, column=12>
+                node: '.' | text: '.' | range: <Point row=30, column=12> -> <Point row=30, column=13>
+                node: 'identifier' | text: 'config' | range: <Point row=30, column=13> -> <Point row=30, column=19>
+              node: '=' | text: '=' | range: <Point row=30, column=20> -> <Point row=30, column=21>
+              node: 'boolean_operator' | text: 'config or Config.from_env()' | range: <Point row=30, column=22> -> <Point row=30, column=49>
+                node: 'identifier' | text: 'config' | range: <Point row=30, column=22> -> <Point row=30, column=28>
+                node: 'or' | text: 'or' | range: <Point row=30, column=29> -> <Point row=30, column=31>
+                node: 'call' | text: 'Config.from_env()' | range: <Point row=30, column=32> -> <Point row=30, column=49>
+                  node: 'attribute' | text: 'Config.from_env' | range: <Point row=30, column=32> -> <Point row=30, column=47>
+                    node: 'identifier' | text: 'Config' | range: <Point row=30, column=32> -> <Point row=30, column=38>
+                    node: '.' | text: '.' | range: <Point row=30, column=38> -> <Point row=30, column=39>
+                    node: 'identifier' | text: 'from_env' | range: <Point row=30, column=39> -> <Point row=30, column=47>
+                  node: 'argument_list' | text: '()' | range: <Point row=30, column=47> -> <Point row=30, column=49>
+                    node: '(' | text: '(' | range: <Point row=30, column=47> -> <Point row=30, column=48>
+                    node: ')' | text: ')' | range: <Point row=30, column=48> -> <Point row=30, column=49>
+          node: 'expression_statement' | text: 'self._provider: Optional["E...' | range: <Point row=31, column=8> -> <Point row=31, column=60>
+            node: 'assignment' | text: 'self._provider: Optional["E...' | range: <Point row=31, column=8> -> <Point row=31, column=60>
+              node: 'attribute' | text: 'self._provider' | range: <Point row=31, column=8> -> <Point row=31, column=22>
+                node: 'identifier' | text: 'self' | range: <Point row=31, column=8> -> <Point row=31, column=12>
+                node: '.' | text: '.' | range: <Point row=31, column=12> -> <Point row=31, column=13>
+                node: 'identifier' | text: '_provider' | range: <Point row=31, column=13> -> <Point row=31, column=22>
+              node: ':' | text: ':' | range: <Point row=31, column=22> -> <Point row=31, column=23>
+              node: 'type' | text: 'Optional["EmbeddingProvider"]' | range: <Point row=31, column=24> -> <Point row=31, column=53>
+                node: 'generic_type' | text: 'Optional["EmbeddingProvider"]' | range: <Point row=31, column=24> -> <Point row=31, column=53>
+                  node: 'identifier' | text: 'Optional' | range: <Point row=31, column=24> -> <Point row=31, column=32>
+                  node: 'type_parameter' | text: '["EmbeddingProvider"]' | range: <Point row=31, column=32> -> <Point row=31, column=53>
+                    node: '[' | text: '[' | range: <Point row=31, column=32> -> <Point row=31, column=33>
+                    node: 'type' | text: '"EmbeddingProvider"' | range: <Point row=31, column=33> -> <Point row=31, column=52>
+                      node: 'string' | text: '"EmbeddingProvider"' | range: <Point row=31, column=33> -> <Point row=31, column=52>
+                        node: 'string_start' | text: '"' | range: <Point row=31, column=33> -> <Point row=31, column=34>
+                        node: 'string_content' | text: 'EmbeddingProvider' | range: <Point row=31, column=34> -> <Point row=31, column=51>
+                        node: 'string_end' | text: '"' | range: <Point row=31, column=51> -> <Point row=31, column=52>
+                    node: ']' | text: ']' | range: <Point row=31, column=52> -> <Point row=31, column=53>
+              node: '=' | text: '=' | range: <Point row=31, column=54> -> <Point row=31, column=55>
+              node: 'none' | text: 'None' | range: <Point row=31, column=56> -> <Point row=31, column=60>
+          node: 'expression_statement' | text: 'self._store: Optional["SQLi...' | range: <Point row=32, column=8> -> <Point row=32, column=51>
+            node: 'assignment' | text: 'self._store: Optional["SQLi...' | range: <Point row=32, column=8> -> <Point row=32, column=51>
+              node: 'attribute' | text: 'self._store' | range: <Point row=32, column=8> -> <Point row=32, column=19>
+                node: 'identifier' | text: 'self' | range: <Point row=32, column=8> -> <Point row=32, column=12>
+                node: '.' | text: '.' | range: <Point row=32, column=12> -> <Point row=32, column=13>
+                node: 'identifier' | text: '_store' | range: <Point row=32, column=13> -> <Point row=32, column=19>
+              node: ':' | text: ':' | range: <Point row=32, column=19> -> <Point row=32, column=20>
+              node: 'type' | text: 'Optional["SQLiteStore"]' | range: <Point row=32, column=21> -> <Point row=32, column=44>
+                node: 'generic_type' | text: 'Optional["SQLiteStore"]' | range: <Point row=32, column=21> -> <Point row=32, column=44>
+                  node: 'identifier' | text: 'Optional' | range: <Point row=32, column=21> -> <Point row=32, column=29>
+                  node: 'type_parameter' | text: '["SQLiteStore"]' | range: <Point row=32, column=29> -> <Point row=32, column=44>
+                    node: '[' | text: '[' | range: <Point row=32, column=29> -> <Point row=32, column=30>
+                    node: 'type' | text: '"SQLiteStore"' | range: <Point row=32, column=30> -> <Point row=32, column=43>
+                      node: 'string' | text: '"SQLiteStore"' | range: <Point row=32, column=30> -> <Point row=32, column=43>
+                        node: 'string_start' | text: '"' | range: <Point row=32, column=30> -> <Point row=32, column=31>
+                        node: 'string_content' | text: 'SQLiteStore' | range: <Point row=32, column=31> -> <Point row=32, column=42>
+                        node: 'string_end' | text: '"' | range: <Point row=32, column=42> -> <Point row=32, column=43>
+                    node: ']' | text: ']' | range: <Point row=32, column=43> -> <Point row=32, column=44>
+              node: '=' | text: '=' | range: <Point row=32, column=45> -> <Point row=32, column=46>
+              node: 'none' | text: 'None' | range: <Point row=32, column=47> -> <Point row=32, column=51>
+          node: 'expression_statement' | text: 'self._vectors: Optional["Fa...' | range: <Point row=33, column=8> -> <Point row=33, column=58>
+            node: 'assignment' | text: 'self._vectors: Optional["Fa...' | range: <Point row=33, column=8> -> <Point row=33, column=58>
+              node: 'attribute' | text: 'self._vectors' | range: <Point row=33, column=8> -> <Point row=33, column=21>
+                node: 'identifier' | text: 'self' | range: <Point row=33, column=8> -> <Point row=33, column=12>
+                node: '.' | text: '.' | range: <Point row=33, column=12> -> <Point row=33, column=13>
+                node: 'identifier' | text: '_vectors' | range: <Point row=33, column=13> -> <Point row=33, column=21>
+              node: ':' | text: ':' | range: <Point row=33, column=21> -> <Point row=33, column=22>
+              node: 'type' | text: 'Optional["FaissVectorIndex"]' | range: <Point row=33, column=23> -> <Point row=33, column=51>
+                node: 'generic_type' | text: 'Optional["FaissVectorIndex"]' | range: <Point row=33, column=23> -> <Point row=33, column=51>
+                  node: 'identifier' | text: 'Optional' | range: <Point row=33, column=23> -> <Point row=33, column=31>
+                  node: 'type_parameter' | text: '["FaissVectorIndex"]' | range: <Point row=33, column=31> -> <Point row=33, column=51>
+                    node: '[' | text: '[' | range: <Point row=33, column=31> -> <Point row=33, column=32>
+                    node: 'type' | text: '"FaissVectorIndex"' | range: <Point row=33, column=32> -> <Point row=33, column=50>
+                      node: 'string' | text: '"FaissVectorIndex"' | range: <Point row=33, column=32> -> <Point row=33, column=50>
+                        node: 'string_start' | text: '"' | range: <Point row=33, column=32> -> <Point row=33, column=33>
+                        node: 'string_content' | text: 'FaissVectorIndex' | range: <Point row=33, column=33> -> <Point row=33, column=49>
+                        node: 'string_end' | text: '"' | range: <Point row=33, column=49> -> <Point row=33, column=50>
+                    node: ']' | text: ']' | range: <Point row=33, column=50> -> <Point row=33, column=51>
+              node: '=' | text: '=' | range: <Point row=33, column=52> -> <Point row=33, column=53>
+              node: 'none' | text: 'None' | range: <Point row=33, column=54> -> <Point row=33, column=58>
+          node: 'expression_statement' | text: 'self._indexer: Optional["In...' | range: <Point row=34, column=8> -> <Point row=34, column=49>
+            node: 'assignment' | text: 'self._indexer: Optional["In...' | range: <Point row=34, column=8> -> <Point row=34, column=49>
+              node: 'attribute' | text: 'self._indexer' | range: <Point row=34, column=8> -> <Point row=34, column=21>
+                node: 'identifier' | text: 'self' | range: <Point row=34, column=8> -> <Point row=34, column=12>
+                node: '.' | text: '.' | range: <Point row=34, column=12> -> <Point row=34, column=13>
+                node: 'identifier' | text: '_indexer' | range: <Point row=34, column=13> -> <Point row=34, column=21>
+              node: ':' | text: ':' | range: <Point row=34, column=21> -> <Point row=34, column=22>
+              node: 'type' | text: 'Optional["Indexer"]' | range: <Point row=34, column=23> -> <Point row=34, column=42>
+                node: 'generic_type' | text: 'Optional["Indexer"]' | range: <Point row=34, column=23> -> <Point row=34, column=42>
+                  node: 'identifier' | text: 'Optional' | range: <Point row=34, column=23> -> <Point row=34, column=31>
+                  node: 'type_parameter' | text: '["Indexer"]' | range: <Point row=34, column=31> -> <Point row=34, column=42>
+                    node: '[' | text: '[' | range: <Point row=34, column=31> -> <Point row=34, column=32>
+                    node: 'type' | text: '"Indexer"' | range: <Point row=34, column=32> -> <Point row=34, column=41>
+                      node: 'string' | text: '"Indexer"' | range: <Point row=34, column=32> -> <Point row=34, column=41>
+                        node: 'string_start' | text: '"' | range: <Point row=34, column=32> -> <Point row=34, column=33>
+                        node: 'string_content' | text: 'Indexer' | range: <Point row=34, column=33> -> <Point row=34, column=40>
+                        node: 'string_end' | text: '"' | range: <Point row=34, column=40> -> <Point row=34, column=41>
+                    node: ']' | text: ']' | range: <Point row=34, column=41> -> <Point row=34, column=42>
+              node: '=' | text: '=' | range: <Point row=34, column=43> -> <Point row=34, column=44>
+              node: 'none' | text: 'None' | range: <Point row=34, column=45> -> <Point row=34, column=49>
+          node: 'expression_statement' | text: 'self._searcher: Optional["H...' | range: <Point row=35, column=8> -> <Point row=35, column=57>
+            node: 'assignment' | text: 'self._searcher: Optional["H...' | range: <Point row=35, column=8> -> <Point row=35, column=57>
+              node: 'attribute' | text: 'self._searcher' | range: <Point row=35, column=8> -> <Point row=35, column=22>
+                node: 'identifier' | text: 'self' | range: <Point row=35, column=8> -> <Point row=35, column=12>
+                node: '.' | text: '.' | range: <Point row=35, column=12> -> <Point row=35, column=13>
+                node: 'identifier' | text: '_searcher' | range: <Point row=35, column=13> -> <Point row=35, column=22>
+              node: ':' | text: ':' | range: <Point row=35, column=22> -> <Point row=35, column=23>
+              node: 'type' | text: 'Optional["HybridSearcher"]' | range: <Point row=35, column=24> -> <Point row=35, column=50>
+                node: 'generic_type' | text: 'Optional["HybridSearcher"]' | range: <Point row=35, column=24> -> <Point row=35, column=50>
+                  node: 'identifier' | text: 'Optional' | range: <Point row=35, column=24> -> <Point row=35, column=32>
+                  node: 'type_parameter' | text: '["HybridSearcher"]' | range: <Point row=35, column=32> -> <Point row=35, column=50>
+                    node: '[' | text: '[' | range: <Point row=35, column=32> -> <Point row=35, column=33>
+                    node: 'type' | text: '"HybridSearcher"' | range: <Point row=35, column=33> -> <Point row=35, column=49>
+                      node: 'string' | text: '"HybridSearcher"' | range: <Point row=35, column=33> -> <Point row=35, column=49>
+                        node: 'string_start' | text: '"' | range: <Point row=35, column=33> -> <Point row=35, column=34>
+                        node: 'string_content' | text: 'HybridSearcher' | range: <Point row=35, column=34> -> <Point row=35, column=48>
+                        node: 'string_end' | text: '"' | range: <Point row=35, column=48> -> <Point row=35, column=49>
+                    node: ']' | text: ']' | range: <Point row=35, column=49> -> <Point row=35, column=50>
+              node: '=' | text: '=' | range: <Point row=35, column=51> -> <Point row=35, column=52>
+              node: 'none' | text: 'None' | range: <Point row=35, column=53> -> <Point row=35, column=57>
+      node: 'comment' | text: '# --- lazily constructed co...' | range: <Point row=37, column=4> -> <Point row=37, column=47>
+      node: 'decorated_definition' | text: '@property\n    def provide...' | range: <Point row=39, column=4> -> <Point row=45, column=29>
+        node: 'decorator' | text: '@property' | range: <Point row=39, column=4> -> <Point row=39, column=13>
+          node: '@' | text: '@' | range: <Point row=39, column=4> -> <Point row=39, column=5>
+          node: 'identifier' | text: 'property' | range: <Point row=39, column=5> -> <Point row=39, column=13>
+        node: 'function_definition' | text: 'def provider(self) -> "Embe...' | range: <Point row=40, column=4> -> <Point row=45, column=29>
+          node: 'def' | text: 'def' | range: <Point row=40, column=4> -> <Point row=40, column=7>
+          node: 'identifier' | text: 'provider' | range: <Point row=40, column=8> -> <Point row=40, column=16>
+          node: 'parameters' | text: '(self)' | range: <Point row=40, column=16> -> <Point row=40, column=22>
+            node: '(' | text: '(' | range: <Point row=40, column=16> -> <Point row=40, column=17>
+            node: 'identifier' | text: 'self' | range: <Point row=40, column=17> -> <Point row=40, column=21>
+            node: ')' | text: ')' | range: <Point row=40, column=21> -> <Point row=40, column=22>
+          node: '->' | text: '->' | range: <Point row=40, column=23> -> <Point row=40, column=25>
+          node: 'type' | text: '"EmbeddingProvider"' | range: <Point row=40, column=26> -> <Point row=40, column=45>
+            node: 'string' | text: '"EmbeddingProvider"' | range: <Point row=40, column=26> -> <Point row=40, column=45>
+              node: 'string_start' | text: '"' | range: <Point row=40, column=26> -> <Point row=40, column=27>
+              node: 'string_content' | text: 'EmbeddingProvider' | range: <Point row=40, column=27> -> <Point row=40, column=44>
+              node: 'string_end' | text: '"' | range: <Point row=40, column=44> -> <Point row=40, column=45>
+          node: ':' | text: ':' | range: <Point row=40, column=45> -> <Point row=40, column=46>
+          node: 'block' | text: 'if self._provider is None:...' | range: <Point row=41, column=8> -> <Point row=45, column=29>
+            node: 'if_statement' | text: 'if self._provider is None:...' | range: <Point row=41, column=8> -> <Point row=44, column=54>
+              node: 'if' | text: 'if' | range: <Point row=41, column=8> -> <Point row=41, column=10>
+              node: 'comparison_operator' | text: 'self._provider is None' | range: <Point row=41, column=11> -> <Point row=41, column=33>
+                node: 'attribute' | text: 'self._provider' | range: <Point row=41, column=11> -> <Point row=41, column=25>
+                  node: 'identifier' | text: 'self' | range: <Point row=41, column=11> -> <Point row=41, column=15>
+                  node: '.' | text: '.' | range: <Point row=41, column=15> -> <Point row=41, column=16>
+                  node: 'identifier' | text: '_provider' | range: <Point row=41, column=16> -> <Point row=41, column=25>
+                node: 'is' | text: 'is' | range: <Point row=41, column=26> -> <Point row=41, column=28>
+                node: 'none' | text: 'None' | range: <Point row=41, column=29> -> <Point row=41, column=33>
+              node: ':' | text: ':' | range: <Point row=41, column=33> -> <Point row=41, column=34>
+              node: 'block' | text: 'from coderag.embeddings imp...' | range: <Point row=42, column=12> -> <Point row=44, column=54>
+                node: 'import_from_statement' | text: 'from coderag.embeddings imp...' | range: <Point row=42, column=12> -> <Point row=42, column=55>
+                  node: 'from' | text: 'from' | range: <Point row=42, column=12> -> <Point row=42, column=16>
+                  node: 'dotted_name' | text: 'coderag.embeddings' | range: <Point row=42, column=17> -> <Point row=42, column=35>
+                    node: 'identifier' | text: 'coderag' | range: <Point row=42, column=17> -> <Point row=42, column=24>
+                    node: '.' | text: '.' | range: <Point row=42, column=24> -> <Point row=42, column=25>
+                    node: 'identifier' | text: 'embeddings' | range: <Point row=42, column=25> -> <Point row=42, column=35>
+                  node: 'import' | text: 'import' | range: <Point row=42, column=36> -> <Point row=42, column=42>
+                  node: 'dotted_name' | text: 'get_provider' | range: <Point row=42, column=43> -> <Point row=42, column=55>
+                    node: 'identifier' | text: 'get_provider' | range: <Point row=42, column=43> -> <Point row=42, column=55>
+                node: 'expression_statement' | text: 'self._provider = get_provid...' | range: <Point row=44, column=12> -> <Point row=44, column=54>
+                  node: 'assignment' | text: 'self._provider = get_provid...' | range: <Point row=44, column=12> -> <Point row=44, column=54>
+                    node: 'attribute' | text: 'self._provider' | range: <Point row=44, column=12> -> <Point row=44, column=26>
+                      node: 'identifier' | text: 'self' | range: <Point row=44, column=12> -> <Point row=44, column=16>
+                      node: '.' | text: '.' | range: <Point row=44, column=16> -> <Point row=44, column=17>
+                      node: 'identifier' | text: '_provider' | range: <Point row=44, column=17> -> <Point row=44, column=26>
+                    node: '=' | text: '=' | range: <Point row=44, column=27> -> <Point row=44, column=28>
+                    node: 'call' | text: 'get_provider(self.config)' | range: <Point row=44, column=29> -> <Point row=44, column=54>
+                      node: 'identifier' | text: 'get_provider' | range: <Point row=44, column=29> -> <Point row=44, column=41>
+                      node: 'argument_list' | text: '(self.config)' | range: <Point row=44, column=41> -> <Point row=44, column=54>
+                        node: '(' | text: '(' | range: <Point row=44, column=41> -> <Point row=44, column=42>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=44, column=42> -> <Point row=44, column=53>
+                          node: 'identifier' | text: 'self' | range: <Point row=44, column=42> -> <Point row=44, column=46>
+                          node: '.' | text: '.' | range: <Point row=44, column=46> -> <Point row=44, column=47>
+                          node: 'identifier' | text: 'config' | range: <Point row=44, column=47> -> <Point row=44, column=53>
+                        node: ')' | text: ')' | range: <Point row=44, column=53> -> <Point row=44, column=54>
+            node: 'return_statement' | text: 'return self._provider' | range: <Point row=45, column=8> -> <Point row=45, column=29>
+              node: 'return' | text: 'return' | range: <Point row=45, column=8> -> <Point row=45, column=14>
+              node: 'attribute' | text: 'self._provider' | range: <Point row=45, column=15> -> <Point row=45, column=29>
+                node: 'identifier' | text: 'self' | range: <Point row=45, column=15> -> <Point row=45, column=19>
+                node: '.' | text: '.' | range: <Point row=45, column=19> -> <Point row=45, column=20>
+                node: 'identifier' | text: '_provider' | range: <Point row=45, column=20> -> <Point row=45, column=29>
+      node: 'decorated_definition' | text: '@property\n    def store(s...' | range: <Point row=47, column=4> -> <Point row=55, column=26>
+        node: 'decorator' | text: '@property' | range: <Point row=47, column=4> -> <Point row=47, column=13>
+          node: '@' | text: '@' | range: <Point row=47, column=4> -> <Point row=47, column=5>
+          node: 'identifier' | text: 'property' | range: <Point row=47, column=5> -> <Point row=47, column=13>
+        node: 'function_definition' | text: 'def store(self) -> "SQLiteS...' | range: <Point row=48, column=4> -> <Point row=55, column=26>
+          node: 'def' | text: 'def' | range: <Point row=48, column=4> -> <Point row=48, column=7>
+          node: 'identifier' | text: 'store' | range: <Point row=48, column=8> -> <Point row=48, column=13>
+          node: 'parameters' | text: '(self)' | range: <Point row=48, column=13> -> <Point row=48, column=19>
+            node: '(' | text: '(' | range: <Point row=48, column=13> -> <Point row=48, column=14>
+            node: 'identifier' | text: 'self' | range: <Point row=48, column=14> -> <Point row=48, column=18>
+            node: ')' | text: ')' | range: <Point row=48, column=18> -> <Point row=48, column=19>
+          node: '->' | text: '->' | range: <Point row=48, column=20> -> <Point row=48, column=22>
+          node: 'type' | text: '"SQLiteStore"' | range: <Point row=48, column=23> -> <Point row=48, column=36>
+            node: 'string' | text: '"SQLiteStore"' | range: <Point row=48, column=23> -> <Point row=48, column=36>
+              node: 'string_start' | text: '"' | range: <Point row=48, column=23> -> <Point row=48, column=24>
+              node: 'string_content' | text: 'SQLiteStore' | range: <Point row=48, column=24> -> <Point row=48, column=35>
+              node: 'string_end' | text: '"' | range: <Point row=48, column=35> -> <Point row=48, column=36>
+          node: ':' | text: ':' | range: <Point row=48, column=36> -> <Point row=48, column=37>
+          node: 'block' | text: 'if self._store is None:\n ...' | range: <Point row=49, column=8> -> <Point row=55, column=26>
+            node: 'if_statement' | text: 'if self._store is None:\n ...' | range: <Point row=49, column=8> -> <Point row=54, column=76>
+              node: 'if' | text: 'if' | range: <Point row=49, column=8> -> <Point row=49, column=10>
+              node: 'comparison_operator' | text: 'self._store is None' | range: <Point row=49, column=11> -> <Point row=49, column=30>
+                node: 'attribute' | text: 'self._store' | range: <Point row=49, column=11> -> <Point row=49, column=22>
+                  node: 'identifier' | text: 'self' | range: <Point row=49, column=11> -> <Point row=49, column=15>
+                  node: '.' | text: '.' | range: <Point row=49, column=15> -> <Point row=49, column=16>
+                  node: 'identifier' | text: '_store' | range: <Point row=49, column=16> -> <Point row=49, column=22>
+                node: 'is' | text: 'is' | range: <Point row=49, column=23> -> <Point row=49, column=25>
+                node: 'none' | text: 'None' | range: <Point row=49, column=26> -> <Point row=49, column=30>
+              node: ':' | text: ':' | range: <Point row=49, column=30> -> <Point row=49, column=31>
+              node: 'block' | text: 'from coderag.store.sqlite_s...' | range: <Point row=50, column=12> -> <Point row=54, column=76>
+                node: 'import_from_statement' | text: 'from coderag.store.sqlite_s...' | range: <Point row=50, column=12> -> <Point row=50, column=62>
+                  node: 'from' | text: 'from' | range: <Point row=50, column=12> -> <Point row=50, column=16>
+                  node: 'dotted_name' | text: 'coderag.store.sqlite_store' | range: <Point row=50, column=17> -> <Point row=50, column=43>
+                    node: 'identifier' | text: 'coderag' | range: <Point row=50, column=17> -> <Point row=50, column=24>
+                    node: '.' | text: '.' | range: <Point row=50, column=24> -> <Point row=50, column=25>
+                    node: 'identifier' | text: 'store' | range: <Point row=50, column=25> -> <Point row=50, column=30>
+                    node: '.' | text: '.' | range: <Point row=50, column=30> -> <Point row=50, column=31>
+                    node: 'identifier' | text: 'sqlite_store' | range: <Point row=50, column=31> -> <Point row=50, column=43>
+                  node: 'import' | text: 'import' | range: <Point row=50, column=44> -> <Point row=50, column=50>
+                  node: 'dotted_name' | text: 'SQLiteStore' | range: <Point row=50, column=51> -> <Point row=50, column=62>
+                    node: 'identifier' | text: 'SQLiteStore' | range: <Point row=50, column=51> -> <Point row=50, column=62>
+                node: 'expression_statement' | text: 'self.config.store_dir.mkdir...' | range: <Point row=52, column=12> -> <Point row=52, column=68>
+                  node: 'call' | text: 'self.config.store_dir.mkdir...' | range: <Point row=52, column=12> -> <Point row=52, column=68>
+                    node: 'attribute' | text: 'self.config.store_dir.mkdir' | range: <Point row=52, column=12> -> <Point row=52, column=39>
+                      node: 'attribute' | text: 'self.config.store_dir' | range: <Point row=52, column=12> -> <Point row=52, column=33>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=52, column=12> -> <Point row=52, column=23>
+                          node: 'identifier' | text: 'self' | range: <Point row=52, column=12> -> <Point row=52, column=16>
+                          node: '.' | text: '.' | range: <Point row=52, column=16> -> <Point row=52, column=17>
+                          node: 'identifier' | text: 'config' | range: <Point row=52, column=17> -> <Point row=52, column=23>
+                        node: '.' | text: '.' | range: <Point row=52, column=23> -> <Point row=52, column=24>
+                        node: 'identifier' | text: 'store_dir' | range: <Point row=52, column=24> -> <Point row=52, column=33>
+                      node: '.' | text: '.' | range: <Point row=52, column=33> -> <Point row=52, column=34>
+                      node: 'identifier' | text: 'mkdir' | range: <Point row=52, column=34> -> <Point row=52, column=39>
+                    node: 'argument_list' | text: '(parents=True, exist_ok=True)' | range: <Point row=52, column=39> -> <Point row=52, column=68>
+                      node: '(' | text: '(' | range: <Point row=52, column=39> -> <Point row=52, column=40>
+                      node: 'keyword_argument' | text: 'parents=True' | range: <Point row=52, column=40> -> <Point row=52, column=52>
+                        node: 'identifier' | text: 'parents' | range: <Point row=52, column=40> -> <Point row=52, column=47>
+                        node: '=' | text: '=' | range: <Point row=52, column=47> -> <Point row=52, column=48>
+                        node: 'true' | text: 'True' | range: <Point row=52, column=48> -> <Point row=52, column=52>
+                      node: ',' | text: ',' | range: <Point row=52, column=52> -> <Point row=52, column=53>
+                      node: 'keyword_argument' | text: 'exist_ok=True' | range: <Point row=52, column=54> -> <Point row=52, column=67>
+                        node: 'identifier' | text: 'exist_ok' | range: <Point row=52, column=54> -> <Point row=52, column=62>
+                        node: '=' | text: '=' | range: <Point row=52, column=62> -> <Point row=52, column=63>
+                        node: 'true' | text: 'True' | range: <Point row=52, column=63> -> <Point row=52, column=67>
+                      node: ')' | text: ')' | range: <Point row=52, column=67> -> <Point row=52, column=68>
+                node: 'expression_statement' | text: 'self._store = SQLiteStore(s...' | range: <Point row=53, column=12> -> <Point row=53, column=58>
+                  node: 'assignment' | text: 'self._store = SQLiteStore(s...' | range: <Point row=53, column=12> -> <Point row=53, column=58>
+                    node: 'attribute' | text: 'self._store' | range: <Point row=53, column=12> -> <Point row=53, column=23>
+                      node: 'identifier' | text: 'self' | range: <Point row=53, column=12> -> <Point row=53, column=16>
+                      node: '.' | text: '.' | range: <Point row=53, column=16> -> <Point row=53, column=17>
+                      node: 'identifier' | text: '_store' | range: <Point row=53, column=17> -> <Point row=53, column=23>
+                    node: '=' | text: '=' | range: <Point row=53, column=24> -> <Point row=53, column=25>
+                    node: 'call' | text: 'SQLiteStore(self.config.db_...' | range: <Point row=53, column=26> -> <Point row=53, column=58>
+                      node: 'identifier' | text: 'SQLiteStore' | range: <Point row=53, column=26> -> <Point row=53, column=37>
+                      node: 'argument_list' | text: '(self.config.db_path)' | range: <Point row=53, column=37> -> <Point row=53, column=58>
+                        node: '(' | text: '(' | range: <Point row=53, column=37> -> <Point row=53, column=38>
+                        node: 'attribute' | text: 'self.config.db_path' | range: <Point row=53, column=38> -> <Point row=53, column=57>
+                          node: 'attribute' | text: 'self.config' | range: <Point row=53, column=38> -> <Point row=53, column=49>
+                            node: 'identifier' | text: 'self' | range: <Point row=53, column=38> -> <Point row=53, column=42>
+                            node: '.' | text: '.' | range: <Point row=53, column=42> -> <Point row=53, column=43>
+                            node: 'identifier' | text: 'config' | range: <Point row=53, column=43> -> <Point row=53, column=49>
+                          node: '.' | text: '.' | range: <Point row=53, column=49> -> <Point row=53, column=50>
+                          node: 'identifier' | text: 'db_path' | range: <Point row=53, column=50> -> <Point row=53, column=57>
+                        node: ')' | text: ')' | range: <Point row=53, column=57> -> <Point row=53, column=58>
+                node: 'expression_statement' | text: 'self._store.bootstrap(self....' | range: <Point row=54, column=12> -> <Point row=54, column=76>
+                  node: 'call' | text: 'self._store.bootstrap(self....' | range: <Point row=54, column=12> -> <Point row=54, column=76>
+                    node: 'attribute' | text: 'self._store.bootstrap' | range: <Point row=54, column=12> -> <Point row=54, column=33>
+                      node: 'attribute' | text: 'self._store' | range: <Point row=54, column=12> -> <Point row=54, column=23>
+                        node: 'identifier' | text: 'self' | range: <Point row=54, column=12> -> <Point row=54, column=16>
+                        node: '.' | text: '.' | range: <Point row=54, column=16> -> <Point row=54, column=17>
+                        node: 'identifier' | text: '_store' | range: <Point row=54, column=17> -> <Point row=54, column=23>
+                      node: '.' | text: '.' | range: <Point row=54, column=23> -> <Point row=54, column=24>
+                      node: 'identifier' | text: 'bootstrap' | range: <Point row=54, column=24> -> <Point row=54, column=33>
+                    node: 'argument_list' | text: '(self.provider.dim, self.pr...' | range: <Point row=54, column=33> -> <Point row=54, column=76>
+                      node: '(' | text: '(' | range: <Point row=54, column=33> -> <Point row=54, column=34>
+                      node: 'attribute' | text: 'self.provider.dim' | range: <Point row=54, column=34> -> <Point row=54, column=51>
+                        node: 'attribute' | text: 'self.provider' | range: <Point row=54, column=34> -> <Point row=54, column=47>
+                          node: 'identifier' | text: 'self' | range: <Point row=54, column=34> -> <Point row=54, column=38>
+                          node: '.' | text: '.' | range: <Point row=54, column=38> -> <Point row=54, column=39>
+                          node: 'identifier' | text: 'provider' | range: <Point row=54, column=39> -> <Point row=54, column=47>
+                        node: '.' | text: '.' | range: <Point row=54, column=47> -> <Point row=54, column=48>
+                        node: 'identifier' | text: 'dim' | range: <Point row=54, column=48> -> <Point row=54, column=51>
+                      node: ',' | text: ',' | range: <Point row=54, column=51> -> <Point row=54, column=52>
+                      node: 'attribute' | text: 'self.provider.model_id' | range: <Point row=54, column=53> -> <Point row=54, column=75>
+                        node: 'attribute' | text: 'self.provider' | range: <Point row=54, column=53> -> <Point row=54, column=66>
+                          node: 'identifier' | text: 'self' | range: <Point row=54, column=53> -> <Point row=54, column=57>
+                          node: '.' | text: '.' | range: <Point row=54, column=57> -> <Point row=54, column=58>
+                          node: 'identifier' | text: 'provider' | range: <Point row=54, column=58> -> <Point row=54, column=66>
+                        node: '.' | text: '.' | range: <Point row=54, column=66> -> <Point row=54, column=67>
+                        node: 'identifier' | text: 'model_id' | range: <Point row=54, column=67> -> <Point row=54, column=75>
+                      node: ')' | text: ')' | range: <Point row=54, column=75> -> <Point row=54, column=76>
+            node: 'return_statement' | text: 'return self._store' | range: <Point row=55, column=8> -> <Point row=55, column=26>
+              node: 'return' | text: 'return' | range: <Point row=55, column=8> -> <Point row=55, column=14>
+              node: 'attribute' | text: 'self._store' | range: <Point row=55, column=15> -> <Point row=55, column=26>
+                node: 'identifier' | text: 'self' | range: <Point row=55, column=15> -> <Point row=55, column=19>
+                node: '.' | text: '.' | range: <Point row=55, column=19> -> <Point row=55, column=20>
+                node: 'identifier' | text: '_store' | range: <Point row=55, column=20> -> <Point row=55, column=26>
+      node: 'decorated_definition' | text: '@property\n    def vectors...' | range: <Point row=57, column=4> -> <Point row=65, column=28>
+        node: 'decorator' | text: '@property' | range: <Point row=57, column=4> -> <Point row=57, column=13>
+          node: '@' | text: '@' | range: <Point row=57, column=4> -> <Point row=57, column=5>
+          node: 'identifier' | text: 'property' | range: <Point row=57, column=5> -> <Point row=57, column=13>
+        node: 'function_definition' | text: 'def vectors(self) -> "Faiss...' | range: <Point row=58, column=4> -> <Point row=65, column=28>
+          node: 'def' | text: 'def' | range: <Point row=58, column=4> -> <Point row=58, column=7>
+          node: 'identifier' | text: 'vectors' | range: <Point row=58, column=8> -> <Point row=58, column=15>
+          node: 'parameters' | text: '(self)' | range: <Point row=58, column=15> -> <Point row=58, column=21>
+            node: '(' | text: '(' | range: <Point row=58, column=15> -> <Point row=58, column=16>
+            node: 'identifier' | text: 'self' | range: <Point row=58, column=16> -> <Point row=58, column=20>
+            node: ')' | text: ')' | range: <Point row=58, column=20> -> <Point row=58, column=21>
+          node: '->' | text: '->' | range: <Point row=58, column=22> -> <Point row=58, column=24>
+          node: 'type' | text: '"FaissVectorIndex"' | range: <Point row=58, column=25> -> <Point row=58, column=43>
+            node: 'string' | text: '"FaissVectorIndex"' | range: <Point row=58, column=25> -> <Point row=58, column=43>
+              node: 'string_start' | text: '"' | range: <Point row=58, column=25> -> <Point row=58, column=26>
+              node: 'string_content' | text: 'FaissVectorIndex' | range: <Point row=58, column=26> -> <Point row=58, column=42>
+              node: 'string_end' | text: '"' | range: <Point row=58, column=42> -> <Point row=58, column=43>
+          node: ':' | text: ':' | range: <Point row=58, column=43> -> <Point row=58, column=44>
+          node: 'block' | text: 'if self._vectors is None:\...' | range: <Point row=59, column=8> -> <Point row=65, column=28>
+            node: 'if_statement' | text: 'if self._vectors is None:\...' | range: <Point row=59, column=8> -> <Point row=64, column=55>
+              node: 'if' | text: 'if' | range: <Point row=59, column=8> -> <Point row=59, column=10>
+              node: 'comparison_operator' | text: 'self._vectors is None' | range: <Point row=59, column=11> -> <Point row=59, column=32>
+                node: 'attribute' | text: 'self._vectors' | range: <Point row=59, column=11> -> <Point row=59, column=24>
+                  node: 'identifier' | text: 'self' | range: <Point row=59, column=11> -> <Point row=59, column=15>
+                  node: '.' | text: '.' | range: <Point row=59, column=15> -> <Point row=59, column=16>
+                  node: 'identifier' | text: '_vectors' | range: <Point row=59, column=16> -> <Point row=59, column=24>
+                node: 'is' | text: 'is' | range: <Point row=59, column=25> -> <Point row=59, column=27>
+                node: 'none' | text: 'None' | range: <Point row=59, column=28> -> <Point row=59, column=32>
+              node: ':' | text: ':' | range: <Point row=59, column=32> -> <Point row=59, column=33>
+              node: 'block' | text: 'from coderag.store.vector_i...' | range: <Point row=60, column=12> -> <Point row=64, column=55>
+                node: 'import_from_statement' | text: 'from coderag.store.vector_i...' | range: <Point row=60, column=12> -> <Point row=60, column=67>
+                  node: 'from' | text: 'from' | range: <Point row=60, column=12> -> <Point row=60, column=16>
+                  node: 'dotted_name' | text: 'coderag.store.vector_index' | range: <Point row=60, column=17> -> <Point row=60, column=43>
+                    node: 'identifier' | text: 'coderag' | range: <Point row=60, column=17> -> <Point row=60, column=24>
+                    node: '.' | text: '.' | range: <Point row=60, column=24> -> <Point row=60, column=25>
+                    node: 'identifier' | text: 'store' | range: <Point row=60, column=25> -> <Point row=60, column=30>
+                    node: '.' | text: '.' | range: <Point row=60, column=30> -> <Point row=60, column=31>
+                    node: 'identifier' | text: 'vector_index' | range: <Point row=60, column=31> -> <Point row=60, column=43>
+                  node: 'import' | text: 'import' | range: <Point row=60, column=44> -> <Point row=60, column=50>
+                  node: 'dotted_name' | text: 'FaissVectorIndex' | range: <Point row=60, column=51> -> <Point row=60, column=67>
+                    node: 'identifier' | text: 'FaissVectorIndex' | range: <Point row=60, column=51> -> <Point row=60, column=67>
+                node: 'expression_statement' | text: 'self._vectors = FaissVector...' | range: <Point row=62, column=12> -> <Point row=62, column=81>
+                  node: 'assignment' | text: 'self._vectors = FaissVector...' | range: <Point row=62, column=12> -> <Point row=62, column=81>
+                    node: 'attribute' | text: 'self._vectors' | range: <Point row=62, column=12> -> <Point row=62, column=25>
+                      node: 'identifier' | text: 'self' | range: <Point row=62, column=12> -> <Point row=62, column=16>
+                      node: '.' | text: '.' | range: <Point row=62, column=16> -> <Point row=62, column=17>
+                      node: 'identifier' | text: '_vectors' | range: <Point row=62, column=17> -> <Point row=62, column=25>
+                    node: '=' | text: '=' | range: <Point row=62, column=26> -> <Point row=62, column=27>
+                    node: 'call' | text: 'FaissVectorIndex.open(self....' | range: <Point row=62, column=28> -> <Point row=62, column=81>
+                      node: 'attribute' | text: 'FaissVectorIndex.open' | range: <Point row=62, column=28> -> <Point row=62, column=49>
+                        node: 'identifier' | text: 'FaissVectorIndex' | range: <Point row=62, column=28> -> <Point row=62, column=44>
+                        node: '.' | text: '.' | range: <Point row=62, column=44> -> <Point row=62, column=45>
+                        node: 'identifier' | text: 'open' | range: <Point row=62, column=45> -> <Point row=62, column=49>
+                      node: 'argument_list' | text: '(self.config, self.provider...' | range: <Point row=62, column=49> -> <Point row=62, column=81>
+                        node: '(' | text: '(' | range: <Point row=62, column=49> -> <Point row=62, column=50>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=62, column=50> -> <Point row=62, column=61>
+                          node: 'identifier' | text: 'self' | range: <Point row=62, column=50> -> <Point row=62, column=54>
+                          node: '.' | text: '.' | range: <Point row=62, column=54> -> <Point row=62, column=55>
+                          node: 'identifier' | text: 'config' | range: <Point row=62, column=55> -> <Point row=62, column=61>
+                        node: ',' | text: ',' | range: <Point row=62, column=61> -> <Point row=62, column=62>
+                        node: 'attribute' | text: 'self.provider.dim' | range: <Point row=62, column=63> -> <Point row=62, column=80>
+                          node: 'attribute' | text: 'self.provider' | range: <Point row=62, column=63> -> <Point row=62, column=76>
+                            node: 'identifier' | text: 'self' | range: <Point row=62, column=63> -> <Point row=62, column=67>
+                            node: '.' | text: '.' | range: <Point row=62, column=67> -> <Point row=62, column=68>
+                            node: 'identifier' | text: 'provider' | range: <Point row=62, column=68> -> <Point row=62, column=76>
+                          node: '.' | text: '.' | range: <Point row=62, column=76> -> <Point row=62, column=77>
+                          node: 'identifier' | text: 'dim' | range: <Point row=62, column=77> -> <Point row=62, column=80>
+                        node: ')' | text: ')' | range: <Point row=62, column=80> -> <Point row=62, column=81>
+                node: 'comment' | text: '# FAISS is a rebuildable ca...' | range: <Point row=63, column=12> -> <Point row=63, column=88>
+                node: 'expression_statement' | text: 'self._vectors.ensure_consis...' | range: <Point row=64, column=12> -> <Point row=64, column=55>
+                  node: 'call' | text: 'self._vectors.ensure_consis...' | range: <Point row=64, column=12> -> <Point row=64, column=55>
+                    node: 'attribute' | text: 'self._vectors.ensure_consis...' | range: <Point row=64, column=12> -> <Point row=64, column=43>
+                      node: 'attribute' | text: 'self._vectors' | range: <Point row=64, column=12> -> <Point row=64, column=25>
+                        node: 'identifier' | text: 'self' | range: <Point row=64, column=12> -> <Point row=64, column=16>
+                        node: '.' | text: '.' | range: <Point row=64, column=16> -> <Point row=64, column=17>
+                        node: 'identifier' | text: '_vectors' | range: <Point row=64, column=17> -> <Point row=64, column=25>
+                      node: '.' | text: '.' | range: <Point row=64, column=25> -> <Point row=64, column=26>
+                      node: 'identifier' | text: 'ensure_consistent' | range: <Point row=64, column=26> -> <Point row=64, column=43>
+                    node: 'argument_list' | text: '(self.store)' | range: <Point row=64, column=43> -> <Point row=64, column=55>
+                      node: '(' | text: '(' | range: <Point row=64, column=43> -> <Point row=64, column=44>
+                      node: 'attribute' | text: 'self.store' | range: <Point row=64, column=44> -> <Point row=64, column=54>
+                        node: 'identifier' | text: 'self' | range: <Point row=64, column=44> -> <Point row=64, column=48>
+                        node: '.' | text: '.' | range: <Point row=64, column=48> -> <Point row=64, column=49>
+                        node: 'identifier' | text: 'store' | range: <Point row=64, column=49> -> <Point row=64, column=54>
+                      node: ')' | text: ')' | range: <Point row=64, column=54> -> <Point row=64, column=55>
+            node: 'return_statement' | text: 'return self._vectors' | range: <Point row=65, column=8> -> <Point row=65, column=28>
+              node: 'return' | text: 'return' | range: <Point row=65, column=8> -> <Point row=65, column=14>
+              node: 'attribute' | text: 'self._vectors' | range: <Point row=65, column=15> -> <Point row=65, column=28>
+                node: 'identifier' | text: 'self' | range: <Point row=65, column=15> -> <Point row=65, column=19>
+                node: '.' | text: '.' | range: <Point row=65, column=19> -> <Point row=65, column=20>
+                node: 'identifier' | text: '_vectors' | range: <Point row=65, column=20> -> <Point row=65, column=28>
+      node: 'decorated_definition' | text: '@property\n    def indexer...' | range: <Point row=67, column=4> -> <Point row=75, column=28>
+        node: 'decorator' | text: '@property' | range: <Point row=67, column=4> -> <Point row=67, column=13>
+          node: '@' | text: '@' | range: <Point row=67, column=4> -> <Point row=67, column=5>
+          node: 'identifier' | text: 'property' | range: <Point row=67, column=5> -> <Point row=67, column=13>
+        node: 'function_definition' | text: 'def indexer(self) -> "Index...' | range: <Point row=68, column=4> -> <Point row=75, column=28>
+          node: 'def' | text: 'def' | range: <Point row=68, column=4> -> <Point row=68, column=7>
+          node: 'identifier' | text: 'indexer' | range: <Point row=68, column=8> -> <Point row=68, column=15>
+          node: 'parameters' | text: '(self)' | range: <Point row=68, column=15> -> <Point row=68, column=21>
+            node: '(' | text: '(' | range: <Point row=68, column=15> -> <Point row=68, column=16>
+            node: 'identifier' | text: 'self' | range: <Point row=68, column=16> -> <Point row=68, column=20>
+            node: ')' | text: ')' | range: <Point row=68, column=20> -> <Point row=68, column=21>
+          node: '->' | text: '->' | range: <Point row=68, column=22> -> <Point row=68, column=24>
+          node: 'type' | text: '"Indexer"' | range: <Point row=68, column=25> -> <Point row=68, column=34>
+            node: 'string' | text: '"Indexer"' | range: <Point row=68, column=25> -> <Point row=68, column=34>
+              node: 'string_start' | text: '"' | range: <Point row=68, column=25> -> <Point row=68, column=26>
+              node: 'string_content' | text: 'Indexer' | range: <Point row=68, column=26> -> <Point row=68, column=33>
+              node: 'string_end' | text: '"' | range: <Point row=68, column=33> -> <Point row=68, column=34>
+          node: ':' | text: ':' | range: <Point row=68, column=34> -> <Point row=68, column=35>
+          node: 'block' | text: 'if self._indexer is None:\...' | range: <Point row=69, column=8> -> <Point row=75, column=28>
+            node: 'if_statement' | text: 'if self._indexer is None:\...' | range: <Point row=69, column=8> -> <Point row=74, column=13>
+              node: 'if' | text: 'if' | range: <Point row=69, column=8> -> <Point row=69, column=10>
+              node: 'comparison_operator' | text: 'self._indexer is None' | range: <Point row=69, column=11> -> <Point row=69, column=32>
+                node: 'attribute' | text: 'self._indexer' | range: <Point row=69, column=11> -> <Point row=69, column=24>
+                  node: 'identifier' | text: 'self' | range: <Point row=69, column=11> -> <Point row=69, column=15>
+                  node: '.' | text: '.' | range: <Point row=69, column=15> -> <Point row=69, column=16>
+                  node: 'identifier' | text: '_indexer' | range: <Point row=69, column=16> -> <Point row=69, column=24>
+                node: 'is' | text: 'is' | range: <Point row=69, column=25> -> <Point row=69, column=27>
+                node: 'none' | text: 'None' | range: <Point row=69, column=28> -> <Point row=69, column=32>
+              node: ':' | text: ':' | range: <Point row=69, column=32> -> <Point row=69, column=33>
+              node: 'block' | text: 'from coderag.indexer import...' | range: <Point row=70, column=12> -> <Point row=74, column=13>
+                node: 'import_from_statement' | text: 'from coderag.indexer import...' | range: <Point row=70, column=12> -> <Point row=70, column=47>
+                  node: 'from' | text: 'from' | range: <Point row=70, column=12> -> <Point row=70, column=16>
+                  node: 'dotted_name' | text: 'coderag.indexer' | range: <Point row=70, column=17> -> <Point row=70, column=32>
+                    node: 'identifier' | text: 'coderag' | range: <Point row=70, column=17> -> <Point row=70, column=24>
+                    node: '.' | text: '.' | range: <Point row=70, column=24> -> <Point row=70, column=25>
+                    node: 'identifier' | text: 'indexer' | range: <Point row=70, column=25> -> <Point row=70, column=32>
+                  node: 'import' | text: 'import' | range: <Point row=70, column=33> -> <Point row=70, column=39>
+                  node: 'dotted_name' | text: 'Indexer' | range: <Point row=70, column=40> -> <Point row=70, column=47>
+                    node: 'identifier' | text: 'Indexer' | range: <Point row=70, column=40> -> <Point row=70, column=47>
+                node: 'expression_statement' | text: 'self._indexer = Indexer(\n...' | range: <Point row=72, column=12> -> <Point row=74, column=13>
+                  node: 'assignment' | text: 'self._indexer = Indexer(\n...' | range: <Point row=72, column=12> -> <Point row=74, column=13>
+                    node: 'attribute' | text: 'self._indexer' | range: <Point row=72, column=12> -> <Point row=72, column=25>
+                      node: 'identifier' | text: 'self' | range: <Point row=72, column=12> -> <Point row=72, column=16>
+                      node: '.' | text: '.' | range: <Point row=72, column=16> -> <Point row=72, column=17>
+                      node: 'identifier' | text: '_indexer' | range: <Point row=72, column=17> -> <Point row=72, column=25>
+                    node: '=' | text: '=' | range: <Point row=72, column=26> -> <Point row=72, column=27>
+                    node: 'call' | text: 'Indexer(\n                ...' | range: <Point row=72, column=28> -> <Point row=74, column=13>
+                      node: 'identifier' | text: 'Indexer' | range: <Point row=72, column=28> -> <Point row=72, column=35>
+                      node: 'argument_list' | text: '(\n                self.co...' | range: <Point row=72, column=35> -> <Point row=74, column=13>
+                        node: '(' | text: '(' | range: <Point row=72, column=35> -> <Point row=72, column=36>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=73, column=16> -> <Point row=73, column=27>
+                          node: 'identifier' | text: 'self' | range: <Point row=73, column=16> -> <Point row=73, column=20>
+                          node: '.' | text: '.' | range: <Point row=73, column=20> -> <Point row=73, column=21>
+                          node: 'identifier' | text: 'config' | range: <Point row=73, column=21> -> <Point row=73, column=27>
+                        node: ',' | text: ',' | range: <Point row=73, column=27> -> <Point row=73, column=28>
+                        node: 'attribute' | text: 'self.provider' | range: <Point row=73, column=29> -> <Point row=73, column=42>
+                          node: 'identifier' | text: 'self' | range: <Point row=73, column=29> -> <Point row=73, column=33>
+                          node: '.' | text: '.' | range: <Point row=73, column=33> -> <Point row=73, column=34>
+                          node: 'identifier' | text: 'provider' | range: <Point row=73, column=34> -> <Point row=73, column=42>
+                        node: ',' | text: ',' | range: <Point row=73, column=42> -> <Point row=73, column=43>
+                        node: 'attribute' | text: 'self.store' | range: <Point row=73, column=44> -> <Point row=73, column=54>
+                          node: 'identifier' | text: 'self' | range: <Point row=73, column=44> -> <Point row=73, column=48>
+                          node: '.' | text: '.' | range: <Point row=73, column=48> -> <Point row=73, column=49>
+                          node: 'identifier' | text: 'store' | range: <Point row=73, column=49> -> <Point row=73, column=54>
+                        node: ',' | text: ',' | range: <Point row=73, column=54> -> <Point row=73, column=55>
+                        node: 'attribute' | text: 'self.vectors' | range: <Point row=73, column=56> -> <Point row=73, column=68>
+                          node: 'identifier' | text: 'self' | range: <Point row=73, column=56> -> <Point row=73, column=60>
+                          node: '.' | text: '.' | range: <Point row=73, column=60> -> <Point row=73, column=61>
+                          node: 'identifier' | text: 'vectors' | range: <Point row=73, column=61> -> <Point row=73, column=68>
+                        node: ')' | text: ')' | range: <Point row=74, column=12> -> <Point row=74, column=13>
+            node: 'return_statement' | text: 'return self._indexer' | range: <Point row=75, column=8> -> <Point row=75, column=28>
+              node: 'return' | text: 'return' | range: <Point row=75, column=8> -> <Point row=75, column=14>
+              node: 'attribute' | text: 'self._indexer' | range: <Point row=75, column=15> -> <Point row=75, column=28>
+                node: 'identifier' | text: 'self' | range: <Point row=75, column=15> -> <Point row=75, column=19>
+                node: '.' | text: '.' | range: <Point row=75, column=19> -> <Point row=75, column=20>
+                node: 'identifier' | text: '_indexer' | range: <Point row=75, column=20> -> <Point row=75, column=28>
+      node: 'decorated_definition' | text: '@property\n    def searche...' | range: <Point row=77, column=4> -> <Point row=85, column=29>
+        node: 'decorator' | text: '@property' | range: <Point row=77, column=4> -> <Point row=77, column=13>
+          node: '@' | text: '@' | range: <Point row=77, column=4> -> <Point row=77, column=5>
+          node: 'identifier' | text: 'property' | range: <Point row=77, column=5> -> <Point row=77, column=13>
+        node: 'function_definition' | text: 'def searcher(self) -> "Hybr...' | range: <Point row=78, column=4> -> <Point row=85, column=29>
+          node: 'def' | text: 'def' | range: <Point row=78, column=4> -> <Point row=78, column=7>
+          node: 'identifier' | text: 'searcher' | range: <Point row=78, column=8> -> <Point row=78, column=16>
+          node: 'parameters' | text: '(self)' | range: <Point row=78, column=16> -> <Point row=78, column=22>
+            node: '(' | text: '(' | range: <Point row=78, column=16> -> <Point row=78, column=17>
+            node: 'identifier' | text: 'self' | range: <Point row=78, column=17> -> <Point row=78, column=21>
+            node: ')' | text: ')' | range: <Point row=78, column=21> -> <Point row=78, column=22>
+          node: '->' | text: '->' | range: <Point row=78, column=23> -> <Point row=78, column=25>
+          node: 'type' | text: '"HybridSearcher"' | range: <Point row=78, column=26> -> <Point row=78, column=42>
+            node: 'string' | text: '"HybridSearcher"' | range: <Point row=78, column=26> -> <Point row=78, column=42>
+              node: 'string_start' | text: '"' | range: <Point row=78, column=26> -> <Point row=78, column=27>
+              node: 'string_content' | text: 'HybridSearcher' | range: <Point row=78, column=27> -> <Point row=78, column=41>
+              node: 'string_end' | text: '"' | range: <Point row=78, column=41> -> <Point row=78, column=42>
+          node: ':' | text: ':' | range: <Point row=78, column=42> -> <Point row=78, column=43>
+          node: 'block' | text: 'if self._searcher is None:...' | range: <Point row=79, column=8> -> <Point row=85, column=29>
+            node: 'if_statement' | text: 'if self._searcher is None:...' | range: <Point row=79, column=8> -> <Point row=84, column=13>
+              node: 'if' | text: 'if' | range: <Point row=79, column=8> -> <Point row=79, column=10>
+              node: 'comparison_operator' | text: 'self._searcher is None' | range: <Point row=79, column=11> -> <Point row=79, column=33>
+                node: 'attribute' | text: 'self._searcher' | range: <Point row=79, column=11> -> <Point row=79, column=25>
+                  node: 'identifier' | text: 'self' | range: <Point row=79, column=11> -> <Point row=79, column=15>
+                  node: '.' | text: '.' | range: <Point row=79, column=15> -> <Point row=79, column=16>
+                  node: 'identifier' | text: '_searcher' | range: <Point row=79, column=16> -> <Point row=79, column=25>
+                node: 'is' | text: 'is' | range: <Point row=79, column=26> -> <Point row=79, column=28>
+                node: 'none' | text: 'None' | range: <Point row=79, column=29> -> <Point row=79, column=33>
+              node: ':' | text: ':' | range: <Point row=79, column=33> -> <Point row=79, column=34>
+              node: 'block' | text: 'from coderag.retrieval.sear...' | range: <Point row=80, column=12> -> <Point row=84, column=13>
+                node: 'import_from_statement' | text: 'from coderag.retrieval.sear...' | range: <Point row=80, column=12> -> <Point row=80, column=63>
+                  node: 'from' | text: 'from' | range: <Point row=80, column=12> -> <Point row=80, column=16>
+                  node: 'dotted_name' | text: 'coderag.retrieval.search' | range: <Point row=80, column=17> -> <Point row=80, column=41>
+                    node: 'identifier' | text: 'coderag' | range: <Point row=80, column=17> -> <Point row=80, column=24>
+                    node: '.' | text: '.' | range: <Point row=80, column=24> -> <Point row=80, column=25>
+                    node: 'identifier' | text: 'retrieval' | range: <Point row=80, column=25> -> <Point row=80, column=34>
+                    node: '.' | text: '.' | range: <Point row=80, column=34> -> <Point row=80, column=35>
+                    node: 'identifier' | text: 'search' | range: <Point row=80, column=35> -> <Point row=80, column=41>
+                  node: 'import' | text: 'import' | range: <Point row=80, column=42> -> <Point row=80, column=48>
+                  node: 'dotted_name' | text: 'HybridSearcher' | range: <Point row=80, column=49> -> <Point row=80, column=63>
+                    node: 'identifier' | text: 'HybridSearcher' | range: <Point row=80, column=49> -> <Point row=80, column=63>
+                node: 'expression_statement' | text: 'self._searcher = HybridSear...' | range: <Point row=82, column=12> -> <Point row=84, column=13>
+                  node: 'assignment' | text: 'self._searcher = HybridSear...' | range: <Point row=82, column=12> -> <Point row=84, column=13>
+                    node: 'attribute' | text: 'self._searcher' | range: <Point row=82, column=12> -> <Point row=82, column=26>
+                      node: 'identifier' | text: 'self' | range: <Point row=82, column=12> -> <Point row=82, column=16>
+                      node: '.' | text: '.' | range: <Point row=82, column=16> -> <Point row=82, column=17>
+                      node: 'identifier' | text: '_searcher' | range: <Point row=82, column=17> -> <Point row=82, column=26>
+                    node: '=' | text: '=' | range: <Point row=82, column=27> -> <Point row=82, column=28>
+                    node: 'call' | text: 'HybridSearcher(\n         ...' | range: <Point row=82, column=29> -> <Point row=84, column=13>
+                      node: 'identifier' | text: 'HybridSearcher' | range: <Point row=82, column=29> -> <Point row=82, column=43>
+                      node: 'argument_list' | text: '(\n                self.co...' | range: <Point row=82, column=43> -> <Point row=84, column=13>
+                        node: '(' | text: '(' | range: <Point row=82, column=43> -> <Point row=82, column=44>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=83, column=16> -> <Point row=83, column=27>
+                          node: 'identifier' | text: 'self' | range: <Point row=83, column=16> -> <Point row=83, column=20>
+                          node: '.' | text: '.' | range: <Point row=83, column=20> -> <Point row=83, column=21>
+                          node: 'identifier' | text: 'config' | range: <Point row=83, column=21> -> <Point row=83, column=27>
+                        node: ',' | text: ',' | range: <Point row=83, column=27> -> <Point row=83, column=28>
+                        node: 'attribute' | text: 'self.provider' | range: <Point row=83, column=29> -> <Point row=83, column=42>
+                          node: 'identifier' | text: 'self' | range: <Point row=83, column=29> -> <Point row=83, column=33>
+                          node: '.' | text: '.' | range: <Point row=83, column=33> -> <Point row=83, column=34>
+                          node: 'identifier' | text: 'provider' | range: <Point row=83, column=34> -> <Point row=83, column=42>
+                        node: ',' | text: ',' | range: <Point row=83, column=42> -> <Point row=83, column=43>
+                        node: 'attribute' | text: 'self.store' | range: <Point row=83, column=44> -> <Point row=83, column=54>
+                          node: 'identifier' | text: 'self' | range: <Point row=83, column=44> -> <Point row=83, column=48>
+                          node: '.' | text: '.' | range: <Point row=83, column=48> -> <Point row=83, column=49>
+                          node: 'identifier' | text: 'store' | range: <Point row=83, column=49> -> <Point row=83, column=54>
+                        node: ',' | text: ',' | range: <Point row=83, column=54> -> <Point row=83, column=55>
+                        node: 'attribute' | text: 'self.vectors' | range: <Point row=83, column=56> -> <Point row=83, column=68>
+                          node: 'identifier' | text: 'self' | range: <Point row=83, column=56> -> <Point row=83, column=60>
+                          node: '.' | text: '.' | range: <Point row=83, column=60> -> <Point row=83, column=61>
+                          node: 'identifier' | text: 'vectors' | range: <Point row=83, column=61> -> <Point row=83, column=68>
+                        node: ')' | text: ')' | range: <Point row=84, column=12> -> <Point row=84, column=13>
+            node: 'return_statement' | text: 'return self._searcher' | range: <Point row=85, column=8> -> <Point row=85, column=29>
+              node: 'return' | text: 'return' | range: <Point row=85, column=8> -> <Point row=85, column=14>
+              node: 'attribute' | text: 'self._searcher' | range: <Point row=85, column=15> -> <Point row=85, column=29>
+                node: 'identifier' | text: 'self' | range: <Point row=85, column=15> -> <Point row=85, column=19>
+                node: '.' | text: '.' | range: <Point row=85, column=19> -> <Point row=85, column=20>
+                node: 'identifier' | text: '_searcher' | range: <Point row=85, column=20> -> <Point row=85, column=29>
+      node: 'comment' | text: '# --- public operations ---' | range: <Point row=87, column=4> -> <Point row=87, column=32>
+      node: 'function_definition' | text: 'def index(\n        self, ...' | range: <Point row=89, column=4> -> <Point row=98, column=52>
+        node: 'def' | text: 'def' | range: <Point row=89, column=4> -> <Point row=89, column=7>
+        node: 'identifier' | text: 'index' | range: <Point row=89, column=8> -> <Point row=89, column=13>
+        node: 'parameters' | text: '(\n        self, path: Opt...' | range: <Point row=89, column=13> -> <Point row=91, column=5>
+          node: '(' | text: '(' | range: <Point row=89, column=13> -> <Point row=89, column=14>
+          node: 'identifier' | text: 'self' | range: <Point row=90, column=8> -> <Point row=90, column=12>
+          node: ',' | text: ',' | range: <Point row=90, column=12> -> <Point row=90, column=13>
+          node: 'typed_default_parameter' | text: 'path: Optional[Union[str, P...' | range: <Point row=90, column=14> -> <Point row=90, column=53>
+            node: 'identifier' | text: 'path' | range: <Point row=90, column=14> -> <Point row=90, column=18>
+            node: ':' | text: ':' | range: <Point row=90, column=18> -> <Point row=90, column=19>
+            node: 'type' | text: 'Optional[Union[str, Path]]' | range: <Point row=90, column=20> -> <Point row=90, column=46>
+              node: 'generic_type' | text: 'Optional[Union[str, Path]]' | range: <Point row=90, column=20> -> <Point row=90, column=46>
+                node: 'identifier' | text: 'Optional' | range: <Point row=90, column=20> -> <Point row=90, column=28>
+                node: 'type_parameter' | text: '[Union[str, Path]]' | range: <Point row=90, column=28> -> <Point row=90, column=46>
+                  node: '[' | text: '[' | range: <Point row=90, column=28> -> <Point row=90, column=29>
+                  node: 'type' | text: 'Union[str, Path]' | range: <Point row=90, column=29> -> <Point row=90, column=45>
+                    node: 'generic_type' | text: 'Union[str, Path]' | range: <Point row=90, column=29> -> <Point row=90, column=45>
+                      node: 'identifier' | text: 'Union' | range: <Point row=90, column=29> -> <Point row=90, column=34>
+                      node: 'type_parameter' | text: '[str, Path]' | range: <Point row=90, column=34> -> <Point row=90, column=45>
+                        node: '[' | text: '[' | range: <Point row=90, column=34> -> <Point row=90, column=35>
+                        node: 'type' | text: 'str' | range: <Point row=90, column=35> -> <Point row=90, column=38>
+                          node: 'identifier' | text: 'str' | range: <Point row=90, column=35> -> <Point row=90, column=38>
+                        node: ',' | text: ',' | range: <Point row=90, column=38> -> <Point row=90, column=39>
+                        node: 'type' | text: 'Path' | range: <Point row=90, column=40> -> <Point row=90, column=44>
+                          node: 'identifier' | text: 'Path' | range: <Point row=90, column=40> -> <Point row=90, column=44>
+                        node: ']' | text: ']' | range: <Point row=90, column=44> -> <Point row=90, column=45>
+                  node: ']' | text: ']' | range: <Point row=90, column=45> -> <Point row=90, column=46>
+            node: '=' | text: '=' | range: <Point row=90, column=47> -> <Point row=90, column=48>
+            node: 'none' | text: 'None' | range: <Point row=90, column=49> -> <Point row=90, column=53>
+          node: ',' | text: ',' | range: <Point row=90, column=53> -> <Point row=90, column=54>
+          node: 'keyword_separator' | text: '*' | range: <Point row=90, column=55> -> <Point row=90, column=56>
+            node: '*' | text: '*' | range: <Point row=90, column=55> -> <Point row=90, column=56>
+          node: ',' | text: ',' | range: <Point row=90, column=56> -> <Point row=90, column=57>
+          node: 'typed_default_parameter' | text: 'full: bool = False' | range: <Point row=90, column=58> -> <Point row=90, column=76>
+            node: 'identifier' | text: 'full' | range: <Point row=90, column=58> -> <Point row=90, column=62>
+            node: ':' | text: ':' | range: <Point row=90, column=62> -> <Point row=90, column=63>
+            node: 'type' | text: 'bool' | range: <Point row=90, column=64> -> <Point row=90, column=68>
+              node: 'identifier' | text: 'bool' | range: <Point row=90, column=64> -> <Point row=90, column=68>
+            node: '=' | text: '=' | range: <Point row=90, column=69> -> <Point row=90, column=70>
+            node: 'false' | text: 'False' | range: <Point row=90, column=71> -> <Point row=90, column=76>
+          node: ')' | text: ')' | range: <Point row=91, column=4> -> <Point row=91, column=5>
+        node: '->' | text: '->' | range: <Point row=91, column=6> -> <Point row=91, column=8>
+        node: 'type' | text: 'IndexStats' | range: <Point row=91, column=9> -> <Point row=91, column=19>
+          node: 'identifier' | text: 'IndexStats' | range: <Point row=91, column=9> -> <Point row=91, column=19>
+        node: ':' | text: ':' | range: <Point row=91, column=19> -> <Point row=91, column=20>
+        node: 'block' | text: '"""Incrementally index ``pa...' | range: <Point row=92, column=8> -> <Point row=98, column=52>
+          node: 'expression_statement' | text: '"""Incrementally index ``pa...' | range: <Point row=92, column=8> -> <Point row=96, column=11>
+            node: 'string' | text: '"""Incrementally index ``pa...' | range: <Point row=92, column=8> -> <Point row=96, column=11>
+              node: 'string_start' | text: '"""' | range: <Point row=92, column=8> -> <Point row=92, column=11>
+              node: 'string_content' | text: 'Incrementally index ``path`...' | range: <Point row=92, column=11> -> <Point row=96, column=8>
+              node: 'string_end' | text: '"""' | range: <Point row=96, column=8> -> <Point row=96, column=11>
+          node: 'expression_statement' | text: 'target = Path(path).expandu...' | range: <Point row=97, column=8> -> <Point row=97, column=77>
+            node: 'assignment' | text: 'target = Path(path).expandu...' | range: <Point row=97, column=8> -> <Point row=97, column=77>
+              node: 'identifier' | text: 'target' | range: <Point row=97, column=8> -> <Point row=97, column=14>
+              node: '=' | text: '=' | range: <Point row=97, column=15> -> <Point row=97, column=16>
+              node: 'conditional_expression' | text: 'Path(path).expanduser() if ...' | range: <Point row=97, column=17> -> <Point row=97, column=77>
+                node: 'call' | text: 'Path(path).expanduser()' | range: <Point row=97, column=17> -> <Point row=97, column=40>
+                  node: 'attribute' | text: 'Path(path).expanduser' | range: <Point row=97, column=17> -> <Point row=97, column=38>
+                    node: 'call' | text: 'Path(path)' | range: <Point row=97, column=17> -> <Point row=97, column=27>
+                      node: 'identifier' | text: 'Path' | range: <Point row=97, column=17> -> <Point row=97, column=21>
+                      node: 'argument_list' | text: '(path)' | range: <Point row=97, column=21> -> <Point row=97, column=27>
+                        node: '(' | text: '(' | range: <Point row=97, column=21> -> <Point row=97, column=22>
+                        node: 'identifier' | text: 'path' | range: <Point row=97, column=22> -> <Point row=97, column=26>
+                        node: ')' | text: ')' | range: <Point row=97, column=26> -> <Point row=97, column=27>
+                    node: '.' | text: '.' | range: <Point row=97, column=27> -> <Point row=97, column=28>
+                    node: 'identifier' | text: 'expanduser' | range: <Point row=97, column=28> -> <Point row=97, column=38>
+                  node: 'argument_list' | text: '()' | range: <Point row=97, column=38> -> <Point row=97, column=40>
+                    node: '(' | text: '(' | range: <Point row=97, column=38> -> <Point row=97, column=39>
+                    node: ')' | text: ')' | range: <Point row=97, column=39> -> <Point row=97, column=40>
+                node: 'if' | text: 'if' | range: <Point row=97, column=41> -> <Point row=97, column=43>
+                node: 'identifier' | text: 'path' | range: <Point row=97, column=44> -> <Point row=97, column=48>
+                node: 'else' | text: 'else' | range: <Point row=97, column=49> -> <Point row=97, column=53>
+                node: 'attribute' | text: 'self.config.watched_dir' | range: <Point row=97, column=54> -> <Point row=97, column=77>
+                  node: 'attribute' | text: 'self.config' | range: <Point row=97, column=54> -> <Point row=97, column=65>
+                    node: 'identifier' | text: 'self' | range: <Point row=97, column=54> -> <Point row=97, column=58>
+                    node: '.' | text: '.' | range: <Point row=97, column=58> -> <Point row=97, column=59>
+                    node: 'identifier' | text: 'config' | range: <Point row=97, column=59> -> <Point row=97, column=65>
+                  node: '.' | text: '.' | range: <Point row=97, column=65> -> <Point row=97, column=66>
+                  node: 'identifier' | text: 'watched_dir' | range: <Point row=97, column=66> -> <Point row=97, column=77>
+          node: 'return_statement' | text: 'return self.indexer.index(t...' | range: <Point row=98, column=8> -> <Point row=98, column=52>
+            node: 'return' | text: 'return' | range: <Point row=98, column=8> -> <Point row=98, column=14>
+            node: 'call' | text: 'self.indexer.index(target, ...' | range: <Point row=98, column=15> -> <Point row=98, column=52>
+              node: 'attribute' | text: 'self.indexer.index' | range: <Point row=98, column=15> -> <Point row=98, column=33>
+                node: 'attribute' | text: 'self.indexer' | range: <Point row=98, column=15> -> <Point row=98, column=27>
+                  node: 'identifier' | text: 'self' | range: <Point row=98, column=15> -> <Point row=98, column=19>
+                  node: '.' | text: '.' | range: <Point row=98, column=19> -> <Point row=98, column=20>
+                  node: 'identifier' | text: 'indexer' | range: <Point row=98, column=20> -> <Point row=98, column=27>
+                node: '.' | text: '.' | range: <Point row=98, column=27> -> <Point row=98, column=28>
+                node: 'identifier' | text: 'index' | range: <Point row=98, column=28> -> <Point row=98, column=33>
+              node: 'argument_list' | text: '(target, full=full)' | range: <Point row=98, column=33> -> <Point row=98, column=52>
+                node: '(' | text: '(' | range: <Point row=98, column=33> -> <Point row=98, column=34>
+                node: 'identifier' | text: 'target' | range: <Point row=98, column=34> -> <Point row=98, column=40>
+                node: ',' | text: ',' | range: <Point row=98, column=40> -> <Point row=98, column=41>
+                node: 'keyword_argument' | text: 'full=full' | range: <Point row=98, column=42> -> <Point row=98, column=51>
+                  node: 'identifier' | text: 'full' | range: <Point row=98, column=42> -> <Point row=98, column=46>
+                  node: '=' | text: '=' | range: <Point row=98, column=46> -> <Point row=98, column=47>
+                  node: 'identifier' | text: 'full' | range: <Point row=98, column=47> -> <Point row=98, column=51>
+                node: ')' | text: ')' | range: <Point row=98, column=51> -> <Point row=98, column=52>
+      node: 'function_definition' | text: 'def search(self, query: str...' | range: <Point row=100, column=4> -> <Point row=102, column=70>
+        node: 'def' | text: 'def' | range: <Point row=100, column=4> -> <Point row=100, column=7>
+        node: 'identifier' | text: 'search' | range: <Point row=100, column=8> -> <Point row=100, column=14>
+        node: 'parameters' | text: '(self, query: str, top_k: O...' | range: <Point row=100, column=14> -> <Point row=100, column=61>
+          node: '(' | text: '(' | range: <Point row=100, column=14> -> <Point row=100, column=15>
+          node: 'identifier' | text: 'self' | range: <Point row=100, column=15> -> <Point row=100, column=19>
+          node: ',' | text: ',' | range: <Point row=100, column=19> -> <Point row=100, column=20>
+          node: 'typed_parameter' | text: 'query: str' | range: <Point row=100, column=21> -> <Point row=100, column=31>
+            node: 'identifier' | text: 'query' | range: <Point row=100, column=21> -> <Point row=100, column=26>
+            node: ':' | text: ':' | range: <Point row=100, column=26> -> <Point row=100, column=27>
+            node: 'type' | text: 'str' | range: <Point row=100, column=28> -> <Point row=100, column=31>
+              node: 'identifier' | text: 'str' | range: <Point row=100, column=28> -> <Point row=100, column=31>
+          node: ',' | text: ',' | range: <Point row=100, column=31> -> <Point row=100, column=32>
+          node: 'typed_default_parameter' | text: 'top_k: Optional[int] = None' | range: <Point row=100, column=33> -> <Point row=100, column=60>
+            node: 'identifier' | text: 'top_k' | range: <Point row=100, column=33> -> <Point row=100, column=38>
+            node: ':' | text: ':' | range: <Point row=100, column=38> -> <Point row=100, column=39>
+            node: 'type' | text: 'Optional[int]' | range: <Point row=100, column=40> -> <Point row=100, column=53>
+              node: 'generic_type' | text: 'Optional[int]' | range: <Point row=100, column=40> -> <Point row=100, column=53>
+                node: 'identifier' | text: 'Optional' | range: <Point row=100, column=40> -> <Point row=100, column=48>
+                node: 'type_parameter' | text: '[int]' | range: <Point row=100, column=48> -> <Point row=100, column=53>
+                  node: '[' | text: '[' | range: <Point row=100, column=48> -> <Point row=100, column=49>
+                  node: 'type' | text: 'int' | range: <Point row=100, column=49> -> <Point row=100, column=52>
+                    node: 'identifier' | text: 'int' | range: <Point row=100, column=49> -> <Point row=100, column=52>
+                  node: ']' | text: ']' | range: <Point row=100, column=52> -> <Point row=100, column=53>
+            node: '=' | text: '=' | range: <Point row=100, column=54> -> <Point row=100, column=55>
+            node: 'none' | text: 'None' | range: <Point row=100, column=56> -> <Point row=100, column=60>
+          node: ')' | text: ')' | range: <Point row=100, column=60> -> <Point row=100, column=61>
+        node: '->' | text: '->' | range: <Point row=100, column=62> -> <Point row=100, column=64>
+        node: 'type' | text: 'List[SearchHit]' | range: <Point row=100, column=65> -> <Point row=100, column=80>
+          node: 'generic_type' | text: 'List[SearchHit]' | range: <Point row=100, column=65> -> <Point row=100, column=80>
+            node: 'identifier' | text: 'List' | range: <Point row=100, column=65> -> <Point row=100, column=69>
+            node: 'type_parameter' | text: '[SearchHit]' | range: <Point row=100, column=69> -> <Point row=100, column=80>
+              node: '[' | text: '[' | range: <Point row=100, column=69> -> <Point row=100, column=70>
+              node: 'type' | text: 'SearchHit' | range: <Point row=100, column=70> -> <Point row=100, column=79>
+                node: 'identifier' | text: 'SearchHit' | range: <Point row=100, column=70> -> <Point row=100, column=79>
+              node: ']' | text: ']' | range: <Point row=100, column=79> -> <Point row=100, column=80>
+        node: ':' | text: ':' | range: <Point row=100, column=80> -> <Point row=100, column=81>
+        node: 'block' | text: '"""Hybrid (dense + lexical)...' | range: <Point row=101, column=8> -> <Point row=102, column=70>
+          node: 'expression_statement' | text: '"""Hybrid (dense + lexical)...' | range: <Point row=101, column=8> -> <Point row=101, column=72>
+            node: 'string' | text: '"""Hybrid (dense + lexical)...' | range: <Point row=101, column=8> -> <Point row=101, column=72>
+              node: 'string_start' | text: '"""' | range: <Point row=101, column=8> -> <Point row=101, column=11>
+              node: 'string_content' | text: 'Hybrid (dense + lexical) se...' | range: <Point row=101, column=11> -> <Point row=101, column=69>
+              node: 'string_end' | text: '"""' | range: <Point row=101, column=69> -> <Point row=101, column=72>
+          node: 'return_statement' | text: 'return self.searcher.search...' | range: <Point row=102, column=8> -> <Point row=102, column=70>
+            node: 'return' | text: 'return' | range: <Point row=102, column=8> -> <Point row=102, column=14>
+            node: 'call' | text: 'self.searcher.search(query,...' | range: <Point row=102, column=15> -> <Point row=102, column=70>
+              node: 'attribute' | text: 'self.searcher.search' | range: <Point row=102, column=15> -> <Point row=102, column=35>
+                node: 'attribute' | text: 'self.searcher' | range: <Point row=102, column=15> -> <Point row=102, column=28>
+                  node: 'identifier' | text: 'self' | range: <Point row=102, column=15> -> <Point row=102, column=19>
+                  node: '.' | text: '.' | range: <Point row=102, column=19> -> <Point row=102, column=20>
+                  node: 'identifier' | text: 'searcher' | range: <Point row=102, column=20> -> <Point row=102, column=28>
+                node: '.' | text: '.' | range: <Point row=102, column=28> -> <Point row=102, column=29>
+                node: 'identifier' | text: 'search' | range: <Point row=102, column=29> -> <Point row=102, column=35>
+              node: 'argument_list' | text: '(query, top_k or self.confi...' | range: <Point row=102, column=35> -> <Point row=102, column=70>
+                node: '(' | text: '(' | range: <Point row=102, column=35> -> <Point row=102, column=36>
+                node: 'identifier' | text: 'query' | range: <Point row=102, column=36> -> <Point row=102, column=41>
+                node: ',' | text: ',' | range: <Point row=102, column=41> -> <Point row=102, column=42>
+                node: 'boolean_operator' | text: 'top_k or self.config.top_k' | range: <Point row=102, column=43> -> <Point row=102, column=69>
+                  node: 'identifier' | text: 'top_k' | range: <Point row=102, column=43> -> <Point row=102, column=48>
+                  node: 'or' | text: 'or' | range: <Point row=102, column=49> -> <Point row=102, column=51>
+                  node: 'attribute' | text: 'self.config.top_k' | range: <Point row=102, column=52> -> <Point row=102, column=69>
+                    node: 'attribute' | text: 'self.config' | range: <Point row=102, column=52> -> <Point row=102, column=63>
+                      node: 'identifier' | text: 'self' | range: <Point row=102, column=52> -> <Point row=102, column=56>
+                      node: '.' | text: '.' | range: <Point row=102, column=56> -> <Point row=102, column=57>
+                      node: 'identifier' | text: 'config' | range: <Point row=102, column=57> -> <Point row=102, column=63>
+                    node: '.' | text: '.' | range: <Point row=102, column=63> -> <Point row=102, column=64>
+                    node: 'identifier' | text: 'top_k' | range: <Point row=102, column=64> -> <Point row=102, column=69>
+                node: ')' | text: ')' | range: <Point row=102, column=69> -> <Point row=102, column=70>
+      node: 'function_definition' | text: 'def get_file(\n        sel...' | range: <Point row=104, column=4> -> <Point row=121, column=38>
+        node: 'def' | text: 'def' | range: <Point row=104, column=4> -> <Point row=104, column=7>
+        node: 'identifier' | text: 'get_file' | range: <Point row=104, column=8> -> <Point row=104, column=16>
+        node: 'parameters' | text: '(\n        self,\n       ...' | range: <Point row=104, column=16> -> <Point row=109, column=5>
+          node: '(' | text: '(' | range: <Point row=104, column=16> -> <Point row=104, column=17>
+          node: 'identifier' | text: 'self' | range: <Point row=105, column=8> -> <Point row=105, column=12>
+          node: ',' | text: ',' | range: <Point row=105, column=12> -> <Point row=105, column=13>
+          node: 'typed_parameter' | text: 'path: Union[str, Path]' | range: <Point row=106, column=8> -> <Point row=106, column=30>
+            node: 'identifier' | text: 'path' | range: <Point row=106, column=8> -> <Point row=106, column=12>
+            node: ':' | text: ':' | range: <Point row=106, column=12> -> <Point row=106, column=13>
+            node: 'type' | text: 'Union[str, Path]' | range: <Point row=106, column=14> -> <Point row=106, column=30>
+              node: 'generic_type' | text: 'Union[str, Path]' | range: <Point row=106, column=14> -> <Point row=106, column=30>
+                node: 'identifier' | text: 'Union' | range: <Point row=106, column=14> -> <Point row=106, column=19>
+                node: 'type_parameter' | text: '[str, Path]' | range: <Point row=106, column=19> -> <Point row=106, column=30>
+                  node: '[' | text: '[' | range: <Point row=106, column=19> -> <Point row=106, column=20>
+                  node: 'type' | text: 'str' | range: <Point row=106, column=20> -> <Point row=106, column=23>
+                    node: 'identifier' | text: 'str' | range: <Point row=106, column=20> -> <Point row=106, column=23>
+                  node: ',' | text: ',' | range: <Point row=106, column=23> -> <Point row=106, column=24>
+                  node: 'type' | text: 'Path' | range: <Point row=106, column=25> -> <Point row=106, column=29>
+                    node: 'identifier' | text: 'Path' | range: <Point row=106, column=25> -> <Point row=106, column=29>
+                  node: ']' | text: ']' | range: <Point row=106, column=29> -> <Point row=106, column=30>
+          node: ',' | text: ',' | range: <Point row=106, column=30> -> <Point row=106, column=31>
+          node: 'typed_default_parameter' | text: 'start_line: Optional[int] =...' | range: <Point row=107, column=8> -> <Point row=107, column=40>
+            node: 'identifier' | text: 'start_line' | range: <Point row=107, column=8> -> <Point row=107, column=18>
+            node: ':' | text: ':' | range: <Point row=107, column=18> -> <Point row=107, column=19>
+            node: 'type' | text: 'Optional[int]' | range: <Point row=107, column=20> -> <Point row=107, column=33>
+              node: 'generic_type' | text: 'Optional[int]' | range: <Point row=107, column=20> -> <Point row=107, column=33>
+                node: 'identifier' | text: 'Optional' | range: <Point row=107, column=20> -> <Point row=107, column=28>
+                node: 'type_parameter' | text: '[int]' | range: <Point row=107, column=28> -> <Point row=107, column=33>
+                  node: '[' | text: '[' | range: <Point row=107, column=28> -> <Point row=107, column=29>
+                  node: 'type' | text: 'int' | range: <Point row=107, column=29> -> <Point row=107, column=32>
+                    node: 'identifier' | text: 'int' | range: <Point row=107, column=29> -> <Point row=107, column=32>
+                  node: ']' | text: ']' | range: <Point row=107, column=32> -> <Point row=107, column=33>
+            node: '=' | text: '=' | range: <Point row=107, column=34> -> <Point row=107, column=35>
+            node: 'none' | text: 'None' | range: <Point row=107, column=36> -> <Point row=107, column=40>
+          node: ',' | text: ',' | range: <Point row=107, column=40> -> <Point row=107, column=41>
+          node: 'typed_default_parameter' | text: 'end_line: Optional[int] = None' | range: <Point row=108, column=8> -> <Point row=108, column=38>
+            node: 'identifier' | text: 'end_line' | range: <Point row=108, column=8> -> <Point row=108, column=16>
+            node: ':' | text: ':' | range: <Point row=108, column=16> -> <Point row=108, column=17>
+            node: 'type' | text: 'Optional[int]' | range: <Point row=108, column=18> -> <Point row=108, column=31>
+              node: 'generic_type' | text: 'Optional[int]' | range: <Point row=108, column=18> -> <Point row=108, column=31>
+                node: 'identifier' | text: 'Optional' | range: <Point row=108, column=18> -> <Point row=108, column=26>
+                node: 'type_parameter' | text: '[int]' | range: <Point row=108, column=26> -> <Point row=108, column=31>
+                  node: '[' | text: '[' | range: <Point row=108, column=26> -> <Point row=108, column=27>
+                  node: 'type' | text: 'int' | range: <Point row=108, column=27> -> <Point row=108, column=30>
+                    node: 'identifier' | text: 'int' | range: <Point row=108, column=27> -> <Point row=108, column=30>
+                  node: ']' | text: ']' | range: <Point row=108, column=30> -> <Point row=108, column=31>
+            node: '=' | text: '=' | range: <Point row=108, column=32> -> <Point row=108, column=33>
+            node: 'none' | text: 'None' | range: <Point row=108, column=34> -> <Point row=108, column=38>
+          node: ',' | text: ',' | range: <Point row=108, column=38> -> <Point row=108, column=39>
+          node: ')' | text: ')' | range: <Point row=109, column=4> -> <Point row=109, column=5>
+        node: '->' | text: '->' | range: <Point row=109, column=6> -> <Point row=109, column=8>
+        node: 'type' | text: 'str' | range: <Point row=109, column=9> -> <Point row=109, column=12>
+          node: 'identifier' | text: 'str' | range: <Point row=109, column=9> -> <Point row=109, column=12>
+        node: ':' | text: ':' | range: <Point row=109, column=12> -> <Point row=109, column=13>
+        node: 'block' | text: '"""Return the contents of a...' | range: <Point row=110, column=8> -> <Point row=121, column=38>
+          node: 'expression_statement' | text: '"""Return the contents of a...' | range: <Point row=110, column=8> -> <Point row=110, column=86>
+            node: 'string' | text: '"""Return the contents of a...' | range: <Point row=110, column=8> -> <Point row=110, column=86>
+              node: 'string_start' | text: '"""' | range: <Point row=110, column=8> -> <Point row=110, column=11>
+              node: 'string_content' | text: 'Return the contents of an i...' | range: <Point row=110, column=11> -> <Point row=110, column=83>
+              node: 'string_end' | text: '"""' | range: <Point row=110, column=83> -> <Point row=110, column=86>
+          node: 'expression_statement' | text: 'full = (self.config.watched...' | range: <Point row=111, column=8> -> <Point row=111, column=63>
+            node: 'assignment' | text: 'full = (self.config.watched...' | range: <Point row=111, column=8> -> <Point row=111, column=63>
+              node: 'identifier' | text: 'full' | range: <Point row=111, column=8> -> <Point row=111, column=12>
+              node: '=' | text: '=' | range: <Point row=111, column=13> -> <Point row=111, column=14>
+              node: 'call' | text: '(self.config.watched_dir / ...' | range: <Point row=111, column=15> -> <Point row=111, column=63>
+                node: 'attribute' | text: '(self.config.watched_dir / ...' | range: <Point row=111, column=15> -> <Point row=111, column=61>
+                  node: 'parenthesized_expression' | text: '(self.config.watched_dir / ...' | range: <Point row=111, column=15> -> <Point row=111, column=53>
+                    node: '(' | text: '(' | range: <Point row=111, column=15> -> <Point row=111, column=16>
+                    node: 'binary_operator' | text: 'self.config.watched_dir / P...' | range: <Point row=111, column=16> -> <Point row=111, column=52>
+                      node: 'attribute' | text: 'self.config.watched_dir' | range: <Point row=111, column=16> -> <Point row=111, column=39>
+                        node: 'attribute' | text: 'self.config' | range: <Point row=111, column=16> -> <Point row=111, column=27>
+                          node: 'identifier' | text: 'self' | range: <Point row=111, column=16> -> <Point row=111, column=20>
+                          node: '.' | text: '.' | range: <Point row=111, column=20> -> <Point row=111, column=21>
+                          node: 'identifier' | text: 'config' | range: <Point row=111, column=21> -> <Point row=111, column=27>
+                        node: '.' | text: '.' | range: <Point row=111, column=27> -> <Point row=111, column=28>
+                        node: 'identifier' | text: 'watched_dir' | range: <Point row=111, column=28> -> <Point row=111, column=39>
+                      node: '/' | text: '/' | range: <Point row=111, column=40> -> <Point row=111, column=41>
+                      node: 'call' | text: 'Path(path)' | range: <Point row=111, column=42> -> <Point row=111, column=52>
+                        node: 'identifier' | text: 'Path' | range: <Point row=111, column=42> -> <Point row=111, column=46>
+                        node: 'argument_list' | text: '(path)' | range: <Point row=111, column=46> -> <Point row=111, column=52>
+                          node: '(' | text: '(' | range: <Point row=111, column=46> -> <Point row=111, column=47>
+                          node: 'identifier' | text: 'path' | range: <Point row=111, column=47> -> <Point row=111, column=51>
+                          node: ')' | text: ')' | range: <Point row=111, column=51> -> <Point row=111, column=52>
+                    node: ')' | text: ')' | range: <Point row=111, column=52> -> <Point row=111, column=53>
+                  node: '.' | text: '.' | range: <Point row=111, column=53> -> <Point row=111, column=54>
+                  node: 'identifier' | text: 'resolve' | range: <Point row=111, column=54> -> <Point row=111, column=61>
+                node: 'argument_list' | text: '()' | range: <Point row=111, column=61> -> <Point row=111, column=63>
+                  node: '(' | text: '(' | range: <Point row=111, column=61> -> <Point row=111, column=62>
+                  node: ')' | text: ')' | range: <Point row=111, column=62> -> <Point row=111, column=63>
+          node: 'expression_statement' | text: 'root = self.config.watched_...' | range: <Point row=112, column=8> -> <Point row=112, column=48>
+            node: 'assignment' | text: 'root = self.config.watched_...' | range: <Point row=112, column=8> -> <Point row=112, column=48>
+              node: 'identifier' | text: 'root' | range: <Point row=112, column=8> -> <Point row=112, column=12>
+              node: '=' | text: '=' | range: <Point row=112, column=13> -> <Point row=112, column=14>
+              node: 'call' | text: 'self.config.watched_dir.res...' | range: <Point row=112, column=15> -> <Point row=112, column=48>
+                node: 'attribute' | text: 'self.config.watched_dir.res...' | range: <Point row=112, column=15> -> <Point row=112, column=46>
+                  node: 'attribute' | text: 'self.config.watched_dir' | range: <Point row=112, column=15> -> <Point row=112, column=38>
+                    node: 'attribute' | text: 'self.config' | range: <Point row=112, column=15> -> <Point row=112, column=26>
+                      node: 'identifier' | text: 'self' | range: <Point row=112, column=15> -> <Point row=112, column=19>
+                      node: '.' | text: '.' | range: <Point row=112, column=19> -> <Point row=112, column=20>
+                      node: 'identifier' | text: 'config' | range: <Point row=112, column=20> -> <Point row=112, column=26>
+                    node: '.' | text: '.' | range: <Point row=112, column=26> -> <Point row=112, column=27>
+                    node: 'identifier' | text: 'watched_dir' | range: <Point row=112, column=27> -> <Point row=112, column=38>
+                  node: '.' | text: '.' | range: <Point row=112, column=38> -> <Point row=112, column=39>
+                  node: 'identifier' | text: 'resolve' | range: <Point row=112, column=39> -> <Point row=112, column=46>
+                node: 'argument_list' | text: '()' | range: <Point row=112, column=46> -> <Point row=112, column=48>
+                  node: '(' | text: '(' | range: <Point row=112, column=46> -> <Point row=112, column=47>
+                  node: ')' | text: ')' | range: <Point row=112, column=47> -> <Point row=112, column=48>
+          node: 'if_statement' | text: 'if root not in full.parents...' | range: <Point row=113, column=8> -> <Point row=114, column=70>
+            node: 'if' | text: 'if' | range: <Point row=113, column=8> -> <Point row=113, column=10>
+            node: 'boolean_operator' | text: 'root not in full.parents an...' | range: <Point row=113, column=11> -> <Point row=113, column=52>
+              node: 'comparison_operator' | text: 'root not in full.parents' | range: <Point row=113, column=11> -> <Point row=113, column=35>
+                node: 'identifier' | text: 'root' | range: <Point row=113, column=11> -> <Point row=113, column=15>
+                node: 'not in' | text: 'not in' | range: <Point row=113, column=16> -> <Point row=113, column=22>
+                  node: 'not' | text: 'not' | range: <Point row=113, column=16> -> <Point row=113, column=19>
+                  node: 'in' | text: 'in' | range: <Point row=113, column=20> -> <Point row=113, column=22>
+                node: 'attribute' | text: 'full.parents' | range: <Point row=113, column=23> -> <Point row=113, column=35>
+                  node: 'identifier' | text: 'full' | range: <Point row=113, column=23> -> <Point row=113, column=27>
+                  node: '.' | text: '.' | range: <Point row=113, column=27> -> <Point row=113, column=28>
+                  node: 'identifier' | text: 'parents' | range: <Point row=113, column=28> -> <Point row=113, column=35>
+              node: 'and' | text: 'and' | range: <Point row=113, column=36> -> <Point row=113, column=39>
+              node: 'comparison_operator' | text: 'full != root' | range: <Point row=113, column=40> -> <Point row=113, column=52>
+                node: 'identifier' | text: 'full' | range: <Point row=113, column=40> -> <Point row=113, column=44>
+                node: '!=' | text: '!=' | range: <Point row=113, column=45> -> <Point row=113, column=47>
+                node: 'identifier' | text: 'root' | range: <Point row=113, column=48> -> <Point row=113, column=52>
+            node: ':' | text: ':' | range: <Point row=113, column=52> -> <Point row=113, column=53>
+            node: 'block' | text: 'raise ValueError(f"Path esc...' | range: <Point row=114, column=12> -> <Point row=114, column=70>
+              node: 'raise_statement' | text: 'raise ValueError(f"Path esc...' | range: <Point row=114, column=12> -> <Point row=114, column=70>
+                node: 'raise' | text: 'raise' | range: <Point row=114, column=12> -> <Point row=114, column=17>
+                node: 'call' | text: 'ValueError(f"Path escapes t...' | range: <Point row=114, column=18> -> <Point row=114, column=70>
+                  node: 'identifier' | text: 'ValueError' | range: <Point row=114, column=18> -> <Point row=114, column=28>
+                  node: 'argument_list' | text: '(f"Path escapes the indexed...' | range: <Point row=114, column=28> -> <Point row=114, column=70>
+                    node: '(' | text: '(' | range: <Point row=114, column=28> -> <Point row=114, column=29>
+                    node: 'string' | text: 'f"Path escapes the indexed ...' | range: <Point row=114, column=29> -> <Point row=114, column=69>
+                      node: 'string_start' | text: 'f"' | range: <Point row=114, column=29> -> <Point row=114, column=31>
+                      node: 'string_content' | text: 'Path escapes the indexed ro...' | range: <Point row=114, column=31> -> <Point row=114, column=62>
+                      node: 'interpolation' | text: '{path}' | range: <Point row=114, column=62> -> <Point row=114, column=68>
+                        node: '{' | text: '{' | range: <Point row=114, column=62> -> <Point row=114, column=63>
+                        node: 'identifier' | text: 'path' | range: <Point row=114, column=63> -> <Point row=114, column=67>
+                        node: '}' | text: '}' | range: <Point row=114, column=67> -> <Point row=114, column=68>
+                      node: 'string_end' | text: '"' | range: <Point row=114, column=68> -> <Point row=114, column=69>
+                    node: ')' | text: ')' | range: <Point row=114, column=69> -> <Point row=114, column=70>
+          node: 'expression_statement' | text: 'text = full.read_text(encod...' | range: <Point row=115, column=8> -> <Point row=115, column=65>
+            node: 'assignment' | text: 'text = full.read_text(encod...' | range: <Point row=115, column=8> -> <Point row=115, column=65>
+              node: 'identifier' | text: 'text' | range: <Point row=115, column=8> -> <Point row=115, column=12>
+              node: '=' | text: '=' | range: <Point row=115, column=13> -> <Point row=115, column=14>
+              node: 'call' | text: 'full.read_text(encoding="ut...' | range: <Point row=115, column=15> -> <Point row=115, column=65>
+                node: 'attribute' | text: 'full.read_text' | range: <Point row=115, column=15> -> <Point row=115, column=29>
+                  node: 'identifier' | text: 'full' | range: <Point row=115, column=15> -> <Point row=115, column=19>
+                  node: '.' | text: '.' | range: <Point row=115, column=19> -> <Point row=115, column=20>
+                  node: 'identifier' | text: 'read_text' | range: <Point row=115, column=20> -> <Point row=115, column=29>
+                node: 'argument_list' | text: '(encoding="utf-8", errors="...' | range: <Point row=115, column=29> -> <Point row=115, column=65>
+                  node: '(' | text: '(' | range: <Point row=115, column=29> -> <Point row=115, column=30>
+                  node: 'keyword_argument' | text: 'encoding="utf-8"' | range: <Point row=115, column=30> -> <Point row=115, column=46>
+                    node: 'identifier' | text: 'encoding' | range: <Point row=115, column=30> -> <Point row=115, column=38>
+                    node: '=' | text: '=' | range: <Point row=115, column=38> -> <Point row=115, column=39>
+                    node: 'string' | text: '"utf-8"' | range: <Point row=115, column=39> -> <Point row=115, column=46>
+                      node: 'string_start' | text: '"' | range: <Point row=115, column=39> -> <Point row=115, column=40>
+                      node: 'string_content' | text: 'utf-8' | range: <Point row=115, column=40> -> <Point row=115, column=45>
+                      node: 'string_end' | text: '"' | range: <Point row=115, column=45> -> <Point row=115, column=46>
+                  node: ',' | text: ',' | range: <Point row=115, column=46> -> <Point row=115, column=47>
+                  node: 'keyword_argument' | text: 'errors="replace"' | range: <Point row=115, column=48> -> <Point row=115, column=64>
+                    node: 'identifier' | text: 'errors' | range: <Point row=115, column=48> -> <Point row=115, column=54>
+                    node: '=' | text: '=' | range: <Point row=115, column=54> -> <Point row=115, column=55>
+                    node: 'string' | text: '"replace"' | range: <Point row=115, column=55> -> <Point row=115, column=64>
+                      node: 'string_start' | text: '"' | range: <Point row=115, column=55> -> <Point row=115, column=56>
+                      node: 'string_content' | text: 'replace' | range: <Point row=115, column=56> -> <Point row=115, column=63>
+                      node: 'string_end' | text: '"' | range: <Point row=115, column=63> -> <Point row=115, column=64>
+                  node: ')' | text: ')' | range: <Point row=115, column=64> -> <Point row=115, column=65>
+          node: 'if_statement' | text: 'if start_line is None and e...' | range: <Point row=116, column=8> -> <Point row=117, column=23>
+            node: 'if' | text: 'if' | range: <Point row=116, column=8> -> <Point row=116, column=10>
+            node: 'boolean_operator' | text: 'start_line is None and end_...' | range: <Point row=116, column=11> -> <Point row=116, column=50>
+              node: 'comparison_operator' | text: 'start_line is None' | range: <Point row=116, column=11> -> <Point row=116, column=29>
+                node: 'identifier' | text: 'start_line' | range: <Point row=116, column=11> -> <Point row=116, column=21>
+                node: 'is' | text: 'is' | range: <Point row=116, column=22> -> <Point row=116, column=24>
+                node: 'none' | text: 'None' | range: <Point row=116, column=25> -> <Point row=116, column=29>
+              node: 'and' | text: 'and' | range: <Point row=116, column=30> -> <Point row=116, column=33>
+              node: 'comparison_operator' | text: 'end_line is None' | range: <Point row=116, column=34> -> <Point row=116, column=50>
+                node: 'identifier' | text: 'end_line' | range: <Point row=116, column=34> -> <Point row=116, column=42>
+                node: 'is' | text: 'is' | range: <Point row=116, column=43> -> <Point row=116, column=45>
+                node: 'none' | text: 'None' | range: <Point row=116, column=46> -> <Point row=116, column=50>
+            node: ':' | text: ':' | range: <Point row=116, column=50> -> <Point row=116, column=51>
+            node: 'block' | text: 'return text' | range: <Point row=117, column=12> -> <Point row=117, column=23>
+              node: 'return_statement' | text: 'return text' | range: <Point row=117, column=12> -> <Point row=117, column=23>
+                node: 'return' | text: 'return' | range: <Point row=117, column=12> -> <Point row=117, column=18>
+                node: 'identifier' | text: 'text' | range: <Point row=117, column=19> -> <Point row=117, column=23>
+          node: 'expression_statement' | text: 'lines = text.splitlines()' | range: <Point row=118, column=8> -> <Point row=118, column=33>
+            node: 'assignment' | text: 'lines = text.splitlines()' | range: <Point row=118, column=8> -> <Point row=118, column=33>
+              node: 'identifier' | text: 'lines' | range: <Point row=118, column=8> -> <Point row=118, column=13>
+              node: '=' | text: '=' | range: <Point row=118, column=14> -> <Point row=118, column=15>
+              node: 'call' | text: 'text.splitlines()' | range: <Point row=118, column=16> -> <Point row=118, column=33>
+                node: 'attribute' | text: 'text.splitlines' | range: <Point row=118, column=16> -> <Point row=118, column=31>
+                  node: 'identifier' | text: 'text' | range: <Point row=118, column=16> -> <Point row=118, column=20>
+                  node: '.' | text: '.' | range: <Point row=118, column=20> -> <Point row=118, column=21>
+                  node: 'identifier' | text: 'splitlines' | range: <Point row=118, column=21> -> <Point row=118, column=31>
+                node: 'argument_list' | text: '()' | range: <Point row=118, column=31> -> <Point row=118, column=33>
+                  node: '(' | text: '(' | range: <Point row=118, column=31> -> <Point row=118, column=32>
+                  node: ')' | text: ')' | range: <Point row=118, column=32> -> <Point row=118, column=33>
+          node: 'expression_statement' | text: 'lo = max(0, (start_line or ...' | range: <Point row=119, column=8> -> <Point row=119, column=42>
+            node: 'assignment' | text: 'lo = max(0, (start_line or ...' | range: <Point row=119, column=8> -> <Point row=119, column=42>
+              node: 'identifier' | text: 'lo' | range: <Point row=119, column=8> -> <Point row=119, column=10>
+              node: '=' | text: '=' | range: <Point row=119, column=11> -> <Point row=119, column=12>
+              node: 'call' | text: 'max(0, (start_line or 1) - 1)' | range: <Point row=119, column=13> -> <Point row=119, column=42>
+                node: 'identifier' | text: 'max' | range: <Point row=119, column=13> -> <Point row=119, column=16>
+                node: 'argument_list' | text: '(0, (start_line or 1) - 1)' | range: <Point row=119, column=16> -> <Point row=119, column=42>
+                  node: '(' | text: '(' | range: <Point row=119, column=16> -> <Point row=119, column=17>
+                  node: 'integer' | text: '0' | range: <Point row=119, column=17> -> <Point row=119, column=18>
+                  node: ',' | text: ',' | range: <Point row=119, column=18> -> <Point row=119, column=19>
+                  node: 'binary_operator' | text: '(start_line or 1) - 1' | range: <Point row=119, column=20> -> <Point row=119, column=41>
+                    node: 'parenthesized_expression' | text: '(start_line or 1)' | range: <Point row=119, column=20> -> <Point row=119, column=37>
+                      node: '(' | text: '(' | range: <Point row=119, column=20> -> <Point row=119, column=21>
+                      node: 'boolean_operator' | text: 'start_line or 1' | range: <Point row=119, column=21> -> <Point row=119, column=36>
+                        node: 'identifier' | text: 'start_line' | range: <Point row=119, column=21> -> <Point row=119, column=31>
+                        node: 'or' | text: 'or' | range: <Point row=119, column=32> -> <Point row=119, column=34>
+                        node: 'integer' | text: '1' | range: <Point row=119, column=35> -> <Point row=119, column=36>
+                      node: ')' | text: ')' | range: <Point row=119, column=36> -> <Point row=119, column=37>
+                    node: '-' | text: '-' | range: <Point row=119, column=38> -> <Point row=119, column=39>
+                    node: 'integer' | text: '1' | range: <Point row=119, column=40> -> <Point row=119, column=41>
+                  node: ')' | text: ')' | range: <Point row=119, column=41> -> <Point row=119, column=42>
+          node: 'expression_statement' | text: 'hi = min(len(lines), end_li...' | range: <Point row=120, column=8> -> <Point row=120, column=52>
+            node: 'assignment' | text: 'hi = min(len(lines), end_li...' | range: <Point row=120, column=8> -> <Point row=120, column=52>
+              node: 'identifier' | text: 'hi' | range: <Point row=120, column=8> -> <Point row=120, column=10>
+              node: '=' | text: '=' | range: <Point row=120, column=11> -> <Point row=120, column=12>
+              node: 'call' | text: 'min(len(lines), end_line or...' | range: <Point row=120, column=13> -> <Point row=120, column=52>
+                node: 'identifier' | text: 'min' | range: <Point row=120, column=13> -> <Point row=120, column=16>
+                node: 'argument_list' | text: '(len(lines), end_line or le...' | range: <Point row=120, column=16> -> <Point row=120, column=52>
+                  node: '(' | text: '(' | range: <Point row=120, column=16> -> <Point row=120, column=17>
+                  node: 'call' | text: 'len(lines)' | range: <Point row=120, column=17> -> <Point row=120, column=27>
+                    node: 'identifier' | text: 'len' | range: <Point row=120, column=17> -> <Point row=120, column=20>
+                    node: 'argument_list' | text: '(lines)' | range: <Point row=120, column=20> -> <Point row=120, column=27>
+                      node: '(' | text: '(' | range: <Point row=120, column=20> -> <Point row=120, column=21>
+                      node: 'identifier' | text: 'lines' | range: <Point row=120, column=21> -> <Point row=120, column=26>
+                      node: ')' | text: ')' | range: <Point row=120, column=26> -> <Point row=120, column=27>
+                  node: ',' | text: ',' | range: <Point row=120, column=27> -> <Point row=120, column=28>
+                  node: 'boolean_operator' | text: 'end_line or len(lines)' | range: <Point row=120, column=29> -> <Point row=120, column=51>
+                    node: 'identifier' | text: 'end_line' | range: <Point row=120, column=29> -> <Point row=120, column=37>
+                    node: 'or' | text: 'or' | range: <Point row=120, column=38> -> <Point row=120, column=40>
+                    node: 'call' | text: 'len(lines)' | range: <Point row=120, column=41> -> <Point row=120, column=51>
+                      node: 'identifier' | text: 'len' | range: <Point row=120, column=41> -> <Point row=120, column=44>
+                      node: 'argument_list' | text: '(lines)' | range: <Point row=120, column=44> -> <Point row=120, column=51>
+                        node: '(' | text: '(' | range: <Point row=120, column=44> -> <Point row=120, column=45>
+                        node: 'identifier' | text: 'lines' | range: <Point row=120, column=45> -> <Point row=120, column=50>
+                        node: ')' | text: ')' | range: <Point row=120, column=50> -> <Point row=120, column=51>
+                  node: ')' | text: ')' | range: <Point row=120, column=51> -> <Point row=120, column=52>
+          node: 'return_statement' | text: 'return "\n".join(lines[lo:hi])' | range: <Point row=121, column=8> -> <Point row=121, column=38>
+            node: 'return' | text: 'return' | range: <Point row=121, column=8> -> <Point row=121, column=14>
+            node: 'call' | text: '"\n".join(lines[lo:hi])' | range: <Point row=121, column=15> -> <Point row=121, column=38>
+              node: 'attribute' | text: '"\n".join' | range: <Point row=121, column=15> -> <Point row=121, column=24>
+                node: 'string' | text: '"\n"' | range: <Point row=121, column=15> -> <Point row=121, column=19>
+                  node: 'string_start' | text: '"' | range: <Point row=121, column=15> -> <Point row=121, column=16>
+                  node: 'string_content' | text: '\n' | range: <Point row=121, column=16> -> <Point row=121, column=18>
+                    node: 'escape_sequence' | text: '\n' | range: <Point row=121, column=16> -> <Point row=121, column=18>
+                  node: 'string_end' | text: '"' | range: <Point row=121, column=18> -> <Point row=121, column=19>
+                node: '.' | text: '.' | range: <Point row=121, column=19> -> <Point row=121, column=20>
+                node: 'identifier' | text: 'join' | range: <Point row=121, column=20> -> <Point row=121, column=24>
+              node: 'argument_list' | text: '(lines[lo:hi])' | range: <Point row=121, column=24> -> <Point row=121, column=38>
+                node: '(' | text: '(' | range: <Point row=121, column=24> -> <Point row=121, column=25>
+                node: 'subscript' | text: 'lines[lo:hi]' | range: <Point row=121, column=25> -> <Point row=121, column=37>
+                  node: 'identifier' | text: 'lines' | range: <Point row=121, column=25> -> <Point row=121, column=30>
+                  node: '[' | text: '[' | range: <Point row=121, column=30> -> <Point row=121, column=31>
+                  node: 'slice' | text: 'lo:hi' | range: <Point row=121, column=31> -> <Point row=121, column=36>
+                    node: 'identifier' | text: 'lo' | range: <Point row=121, column=31> -> <Point row=121, column=33>
+                    node: ':' | text: ':' | range: <Point row=121, column=33> -> <Point row=121, column=34>
+                    node: 'identifier' | text: 'hi' | range: <Point row=121, column=34> -> <Point row=121, column=36>
+                  node: ']' | text: ']' | range: <Point row=121, column=36> -> <Point row=121, column=37>
+                node: ')' | text: ')' | range: <Point row=121, column=37> -> <Point row=121, column=38>
+      node: 'function_definition' | text: 'def delete_path(self, path:...' | range: <Point row=123, column=4> -> <Point row=134, column=27>
+        node: 'def' | text: 'def' | range: <Point row=123, column=4> -> <Point row=123, column=7>
+        node: 'identifier' | text: 'delete_path' | range: <Point row=123, column=8> -> <Point row=123, column=19>
+        node: 'parameters' | text: '(self, path: Union[str, Path])' | range: <Point row=123, column=19> -> <Point row=123, column=49>
+          node: '(' | text: '(' | range: <Point row=123, column=19> -> <Point row=123, column=20>
+          node: 'identifier' | text: 'self' | range: <Point row=123, column=20> -> <Point row=123, column=24>
+          node: ',' | text: ',' | range: <Point row=123, column=24> -> <Point row=123, column=25>
+          node: 'typed_parameter' | text: 'path: Union[str, Path]' | range: <Point row=123, column=26> -> <Point row=123, column=48>
+            node: 'identifier' | text: 'path' | range: <Point row=123, column=26> -> <Point row=123, column=30>
+            node: ':' | text: ':' | range: <Point row=123, column=30> -> <Point row=123, column=31>
+            node: 'type' | text: 'Union[str, Path]' | range: <Point row=123, column=32> -> <Point row=123, column=48>
+              node: 'generic_type' | text: 'Union[str, Path]' | range: <Point row=123, column=32> -> <Point row=123, column=48>
+                node: 'identifier' | text: 'Union' | range: <Point row=123, column=32> -> <Point row=123, column=37>
+                node: 'type_parameter' | text: '[str, Path]' | range: <Point row=123, column=37> -> <Point row=123, column=48>
+                  node: '[' | text: '[' | range: <Point row=123, column=37> -> <Point row=123, column=38>
+                  node: 'type' | text: 'str' | range: <Point row=123, column=38> -> <Point row=123, column=41>
+                    node: 'identifier' | text: 'str' | range: <Point row=123, column=38> -> <Point row=123, column=41>
+                  node: ',' | text: ',' | range: <Point row=123, column=41> -> <Point row=123, column=42>
+                  node: 'type' | text: 'Path' | range: <Point row=123, column=43> -> <Point row=123, column=47>
+                    node: 'identifier' | text: 'Path' | range: <Point row=123, column=43> -> <Point row=123, column=47>
+                  node: ']' | text: ']' | range: <Point row=123, column=47> -> <Point row=123, column=48>
+          node: ')' | text: ')' | range: <Point row=123, column=48> -> <Point row=123, column=49>
+        node: '->' | text: '->' | range: <Point row=123, column=50> -> <Point row=123, column=52>
+        node: 'type' | text: 'int' | range: <Point row=123, column=53> -> <Point row=123, column=56>
+          node: 'identifier' | text: 'int' | range: <Point row=123, column=53> -> <Point row=123, column=56>
+        node: ':' | text: ':' | range: <Point row=123, column=56> -> <Point row=123, column=57>
+        node: 'block' | text: '"""Forget a file that was r...' | range: <Point row=124, column=8> -> <Point row=134, column=27>
+          node: 'expression_statement' | text: '"""Forget a file that was r...' | range: <Point row=124, column=8> -> <Point row=124, column=79>
+            node: 'string' | text: '"""Forget a file that was r...' | range: <Point row=124, column=8> -> <Point row=124, column=79>
+              node: 'string_start' | text: '"""' | range: <Point row=124, column=8> -> <Point row=124, column=11>
+              node: 'string_content' | text: 'Forget a file that was remo...' | range: <Point row=124, column=11> -> <Point row=124, column=76>
+              node: 'string_end' | text: '"""' | range: <Point row=124, column=76> -> <Point row=124, column=79>
+          node: 'expression_statement' | text: 'root = self.config.watched_...' | range: <Point row=125, column=8> -> <Point row=125, column=48>
+            node: 'assignment' | text: 'root = self.config.watched_...' | range: <Point row=125, column=8> -> <Point row=125, column=48>
+              node: 'identifier' | text: 'root' | range: <Point row=125, column=8> -> <Point row=125, column=12>
+              node: '=' | text: '=' | range: <Point row=125, column=13> -> <Point row=125, column=14>
+              node: 'call' | text: 'self.config.watched_dir.res...' | range: <Point row=125, column=15> -> <Point row=125, column=48>
+                node: 'attribute' | text: 'self.config.watched_dir.res...' | range: <Point row=125, column=15> -> <Point row=125, column=46>
+                  node: 'attribute' | text: 'self.config.watched_dir' | range: <Point row=125, column=15> -> <Point row=125, column=38>
+                    node: 'attribute' | text: 'self.config' | range: <Point row=125, column=15> -> <Point row=125, column=26>
+                      node: 'identifier' | text: 'self' | range: <Point row=125, column=15> -> <Point row=125, column=19>
+                      node: '.' | text: '.' | range: <Point row=125, column=19> -> <Point row=125, column=20>
+                      node: 'identifier' | text: 'config' | range: <Point row=125, column=20> -> <Point row=125, column=26>
+                    node: '.' | text: '.' | range: <Point row=125, column=26> -> <Point row=125, column=27>
+                    node: 'identifier' | text: 'watched_dir' | range: <Point row=125, column=27> -> <Point row=125, column=38>
+                  node: '.' | text: '.' | range: <Point row=125, column=38> -> <Point row=125, column=39>
+                  node: 'identifier' | text: 'resolve' | range: <Point row=125, column=39> -> <Point row=125, column=46>
+                node: 'argument_list' | text: '()' | range: <Point row=125, column=46> -> <Point row=125, column=48>
+                  node: '(' | text: '(' | range: <Point row=125, column=46> -> <Point row=125, column=47>
+                  node: ')' | text: ')' | range: <Point row=125, column=47> -> <Point row=125, column=48>
+          node: 'try_statement' | text: 'try:\n            rel = Pa...' | range: <Point row=126, column=8> -> <Point row=129, column=20>
+            node: 'try' | text: 'try' | range: <Point row=126, column=8> -> <Point row=126, column=11>
+            node: ':' | text: ':' | range: <Point row=126, column=11> -> <Point row=126, column=12>
+            node: 'block' | text: 'rel = Path(path).resolve()....' | range: <Point row=127, column=12> -> <Point row=127, column=67>
+              node: 'expression_statement' | text: 'rel = Path(path).resolve()....' | range: <Point row=127, column=12> -> <Point row=127, column=67>
+                node: 'assignment' | text: 'rel = Path(path).resolve()....' | range: <Point row=127, column=12> -> <Point row=127, column=67>
+                  node: 'identifier' | text: 'rel' | range: <Point row=127, column=12> -> <Point row=127, column=15>
+                  node: '=' | text: '=' | range: <Point row=127, column=16> -> <Point row=127, column=17>
+                  node: 'call' | text: 'Path(path).resolve().relati...' | range: <Point row=127, column=18> -> <Point row=127, column=67>
+                    node: 'attribute' | text: 'Path(path).resolve().relati...' | range: <Point row=127, column=18> -> <Point row=127, column=65>
+                      node: 'call' | text: 'Path(path).resolve().relati...' | range: <Point row=127, column=18> -> <Point row=127, column=56>
+                        node: 'attribute' | text: 'Path(path).resolve().relati...' | range: <Point row=127, column=18> -> <Point row=127, column=50>
+                          node: 'call' | text: 'Path(path).resolve()' | range: <Point row=127, column=18> -> <Point row=127, column=38>
+                            node: 'attribute' | text: 'Path(path).resolve' | range: <Point row=127, column=18> -> <Point row=127, column=36>
+                              node: 'call' | text: 'Path(path)' | range: <Point row=127, column=18> -> <Point row=127, column=28>
+                                node: 'identifier' | text: 'Path' | range: <Point row=127, column=18> -> <Point row=127, column=22>
+                                node: 'argument_list' | text: '(path)' | range: <Point row=127, column=22> -> <Point row=127, column=28>
+                                  node: '(' | text: '(' | range: <Point row=127, column=22> -> <Point row=127, column=23>
+                                  node: 'identifier' | text: 'path' | range: <Point row=127, column=23> -> <Point row=127, column=27>
+                                  node: ')' | text: ')' | range: <Point row=127, column=27> -> <Point row=127, column=28>
+                              node: '.' | text: '.' | range: <Point row=127, column=28> -> <Point row=127, column=29>
+                              node: 'identifier' | text: 'resolve' | range: <Point row=127, column=29> -> <Point row=127, column=36>
+                            node: 'argument_list' | text: '()' | range: <Point row=127, column=36> -> <Point row=127, column=38>
+                              node: '(' | text: '(' | range: <Point row=127, column=36> -> <Point row=127, column=37>
+                              node: ')' | text: ')' | range: <Point row=127, column=37> -> <Point row=127, column=38>
+                          node: '.' | text: '.' | range: <Point row=127, column=38> -> <Point row=127, column=39>
+                          node: 'identifier' | text: 'relative_to' | range: <Point row=127, column=39> -> <Point row=127, column=50>
+                        node: 'argument_list' | text: '(root)' | range: <Point row=127, column=50> -> <Point row=127, column=56>
+                          node: '(' | text: '(' | range: <Point row=127, column=50> -> <Point row=127, column=51>
+                          node: 'identifier' | text: 'root' | range: <Point row=127, column=51> -> <Point row=127, column=55>
+                          node: ')' | text: ')' | range: <Point row=127, column=55> -> <Point row=127, column=56>
+                      node: '.' | text: '.' | range: <Point row=127, column=56> -> <Point row=127, column=57>
+                      node: 'identifier' | text: 'as_posix' | range: <Point row=127, column=57> -> <Point row=127, column=65>
+                    node: 'argument_list' | text: '()' | range: <Point row=127, column=65> -> <Point row=127, column=67>
+                      node: '(' | text: '(' | range: <Point row=127, column=65> -> <Point row=127, column=66>
+                      node: ')' | text: ')' | range: <Point row=127, column=66> -> <Point row=127, column=67>
+            node: 'except_clause' | text: 'except ValueError:\n      ...' | range: <Point row=128, column=8> -> <Point row=129, column=20>
+              node: 'except' | text: 'except' | range: <Point row=128, column=8> -> <Point row=128, column=14>
+              node: 'identifier' | text: 'ValueError' | range: <Point row=128, column=15> -> <Point row=128, column=25>
+              node: ':' | text: ':' | range: <Point row=128, column=25> -> <Point row=128, column=26>
+              node: 'block' | text: 'return 0' | range: <Point row=129, column=12> -> <Point row=129, column=20>
+                node: 'return_statement' | text: 'return 0' | range: <Point row=129, column=12> -> <Point row=129, column=20>
+                  node: 'return' | text: 'return' | range: <Point row=129, column=12> -> <Point row=129, column=18>
+                  node: 'integer' | text: '0' | range: <Point row=129, column=19> -> <Point row=129, column=20>
+          node: 'expression_statement' | text: 'removed = self.store.delete...' | range: <Point row=130, column=8> -> <Point row=130, column=45>
+            node: 'assignment' | text: 'removed = self.store.delete...' | range: <Point row=130, column=8> -> <Point row=130, column=45>
+              node: 'identifier' | text: 'removed' | range: <Point row=130, column=8> -> <Point row=130, column=15>
+              node: '=' | text: '=' | range: <Point row=130, column=16> -> <Point row=130, column=17>
+              node: 'call' | text: 'self.store.delete_file(rel)' | range: <Point row=130, column=18> -> <Point row=130, column=45>
+                node: 'attribute' | text: 'self.store.delete_file' | range: <Point row=130, column=18> -> <Point row=130, column=40>
+                  node: 'attribute' | text: 'self.store' | range: <Point row=130, column=18> -> <Point row=130, column=28>
+                    node: 'identifier' | text: 'self' | range: <Point row=130, column=18> -> <Point row=130, column=22>
+                    node: '.' | text: '.' | range: <Point row=130, column=22> -> <Point row=130, column=23>
+                    node: 'identifier' | text: 'store' | range: <Point row=130, column=23> -> <Point row=130, column=28>
+                  node: '.' | text: '.' | range: <Point row=130, column=28> -> <Point row=130, column=29>
+                  node: 'identifier' | text: 'delete_file' | range: <Point row=130, column=29> -> <Point row=130, column=40>
+                node: 'argument_list' | text: '(rel)' | range: <Point row=130, column=40> -> <Point row=130, column=45>
+                  node: '(' | text: '(' | range: <Point row=130, column=40> -> <Point row=130, column=41>
+                  node: 'identifier' | text: 'rel' | range: <Point row=130, column=41> -> <Point row=130, column=44>
+                  node: ')' | text: ')' | range: <Point row=130, column=44> -> <Point row=130, column=45>
+          node: 'if_statement' | text: 'if removed:\n            s...' | range: <Point row=131, column=8> -> <Point row=133, column=31>
+            node: 'if' | text: 'if' | range: <Point row=131, column=8> -> <Point row=131, column=10>
+            node: 'identifier' | text: 'removed' | range: <Point row=131, column=11> -> <Point row=131, column=18>
+            node: ':' | text: ':' | range: <Point row=131, column=18> -> <Point row=131, column=19>
+            node: 'block' | text: 'self.vectors.remove(removed...' | range: <Point row=132, column=12> -> <Point row=133, column=31>
+              node: 'expression_statement' | text: 'self.vectors.remove(removed)' | range: <Point row=132, column=12> -> <Point row=132, column=40>
+                node: 'call' | text: 'self.vectors.remove(removed)' | range: <Point row=132, column=12> -> <Point row=132, column=40>
+                  node: 'attribute' | text: 'self.vectors.remove' | range: <Point row=132, column=12> -> <Point row=132, column=31>
+                    node: 'attribute' | text: 'self.vectors' | range: <Point row=132, column=12> -> <Point row=132, column=24>
+                      node: 'identifier' | text: 'self' | range: <Point row=132, column=12> -> <Point row=132, column=16>
+                      node: '.' | text: '.' | range: <Point row=132, column=16> -> <Point row=132, column=17>
+                      node: 'identifier' | text: 'vectors' | range: <Point row=132, column=17> -> <Point row=132, column=24>
+                    node: '.' | text: '.' | range: <Point row=132, column=24> -> <Point row=132, column=25>
+                    node: 'identifier' | text: 'remove' | range: <Point row=132, column=25> -> <Point row=132, column=31>
+                  node: 'argument_list' | text: '(removed)' | range: <Point row=132, column=31> -> <Point row=132, column=40>
+                    node: '(' | text: '(' | range: <Point row=132, column=31> -> <Point row=132, column=32>
+                    node: 'identifier' | text: 'removed' | range: <Point row=132, column=32> -> <Point row=132, column=39>
+                    node: ')' | text: ')' | range: <Point row=132, column=39> -> <Point row=132, column=40>
+              node: 'expression_statement' | text: 'self.vectors.save()' | range: <Point row=133, column=12> -> <Point row=133, column=31>
+                node: 'call' | text: 'self.vectors.save()' | range: <Point row=133, column=12> -> <Point row=133, column=31>
+                  node: 'attribute' | text: 'self.vectors.save' | range: <Point row=133, column=12> -> <Point row=133, column=29>
+                    node: 'attribute' | text: 'self.vectors' | range: <Point row=133, column=12> -> <Point row=133, column=24>
+                      node: 'identifier' | text: 'self' | range: <Point row=133, column=12> -> <Point row=133, column=16>
+                      node: '.' | text: '.' | range: <Point row=133, column=16> -> <Point row=133, column=17>
+                      node: 'identifier' | text: 'vectors' | range: <Point row=133, column=17> -> <Point row=133, column=24>
+                    node: '.' | text: '.' | range: <Point row=133, column=24> -> <Point row=133, column=25>
+                    node: 'identifier' | text: 'save' | range: <Point row=133, column=25> -> <Point row=133, column=29>
+                  node: 'argument_list' | text: '()' | range: <Point row=133, column=29> -> <Point row=133, column=31>
+                    node: '(' | text: '(' | range: <Point row=133, column=29> -> <Point row=133, column=30>
+                    node: ')' | text: ')' | range: <Point row=133, column=30> -> <Point row=133, column=31>
+          node: 'return_statement' | text: 'return len(removed)' | range: <Point row=134, column=8> -> <Point row=134, column=27>
+            node: 'return' | text: 'return' | range: <Point row=134, column=8> -> <Point row=134, column=14>
+            node: 'call' | text: 'len(removed)' | range: <Point row=134, column=15> -> <Point row=134, column=27>
+              node: 'identifier' | text: 'len' | range: <Point row=134, column=15> -> <Point row=134, column=18>
+              node: 'argument_list' | text: '(removed)' | range: <Point row=134, column=18> -> <Point row=134, column=27>
+                node: '(' | text: '(' | range: <Point row=134, column=18> -> <Point row=134, column=19>
+                node: 'identifier' | text: 'removed' | range: <Point row=134, column=19> -> <Point row=134, column=26>
+                node: ')' | text: ')' | range: <Point row=134, column=26> -> <Point row=134, column=27>
+      node: 'function_definition' | text: 'def status(self) -> dict:\...' | range: <Point row=136, column=4> -> <Point row=149, column=9>
+        node: 'def' | text: 'def' | range: <Point row=136, column=4> -> <Point row=136, column=7>
+        node: 'identifier' | text: 'status' | range: <Point row=136, column=8> -> <Point row=136, column=14>
+        node: 'parameters' | text: '(self)' | range: <Point row=136, column=14> -> <Point row=136, column=20>
+          node: '(' | text: '(' | range: <Point row=136, column=14> -> <Point row=136, column=15>
+          node: 'identifier' | text: 'self' | range: <Point row=136, column=15> -> <Point row=136, column=19>
+          node: ')' | text: ')' | range: <Point row=136, column=19> -> <Point row=136, column=20>
+        node: '->' | text: '->' | range: <Point row=136, column=21> -> <Point row=136, column=23>
+        node: 'type' | text: 'dict' | range: <Point row=136, column=24> -> <Point row=136, column=28>
+          node: 'identifier' | text: 'dict' | range: <Point row=136, column=24> -> <Point row=136, column=28>
+        node: ':' | text: ':' | range: <Point row=136, column=28> -> <Point row=136, column=29>
+        node: 'block' | text: '"""Index statistics and pro...' | range: <Point row=137, column=8> -> <Point row=149, column=9>
+          node: 'expression_statement' | text: '"""Index statistics and pro...' | range: <Point row=137, column=8> -> <Point row=137, column=46>
+            node: 'string' | text: '"""Index statistics and pro...' | range: <Point row=137, column=8> -> <Point row=137, column=46>
+              node: 'string_start' | text: '"""' | range: <Point row=137, column=8> -> <Point row=137, column=11>
+              node: 'string_content' | text: 'Index statistics and proven...' | range: <Point row=137, column=11> -> <Point row=137, column=43>
+              node: 'string_end' | text: '"""' | range: <Point row=137, column=43> -> <Point row=137, column=46>
+          node: 'expression_statement' | text: 'stats = self.store.stats()' | range: <Point row=138, column=8> -> <Point row=138, column=34>
+            node: 'assignment' | text: 'stats = self.store.stats()' | range: <Point row=138, column=8> -> <Point row=138, column=34>
+              node: 'identifier' | text: 'stats' | range: <Point row=138, column=8> -> <Point row=138, column=13>
+              node: '=' | text: '=' | range: <Point row=138, column=14> -> <Point row=138, column=15>
+              node: 'call' | text: 'self.store.stats()' | range: <Point row=138, column=16> -> <Point row=138, column=34>
+                node: 'attribute' | text: 'self.store.stats' | range: <Point row=138, column=16> -> <Point row=138, column=32>
+                  node: 'attribute' | text: 'self.store' | range: <Point row=138, column=16> -> <Point row=138, column=26>
+                    node: 'identifier' | text: 'self' | range: <Point row=138, column=16> -> <Point row=138, column=20>
+                    node: '.' | text: '.' | range: <Point row=138, column=20> -> <Point row=138, column=21>
+                    node: 'identifier' | text: 'store' | range: <Point row=138, column=21> -> <Point row=138, column=26>
+                  node: '.' | text: '.' | range: <Point row=138, column=26> -> <Point row=138, column=27>
+                  node: 'identifier' | text: 'stats' | range: <Point row=138, column=27> -> <Point row=138, column=32>
+                node: 'argument_list' | text: '()' | range: <Point row=138, column=32> -> <Point row=138, column=34>
+                  node: '(' | text: '(' | range: <Point row=138, column=32> -> <Point row=138, column=33>
+                  node: ')' | text: ')' | range: <Point row=138, column=33> -> <Point row=138, column=34>
+          node: 'return_statement' | text: 'return {\n            "pro...' | range: <Point row=139, column=8> -> <Point row=149, column=9>
+            node: 'return' | text: 'return' | range: <Point row=139, column=8> -> <Point row=139, column=14>
+            node: 'dictionary' | text: '{\n            "provider":...' | range: <Point row=139, column=15> -> <Point row=149, column=9>
+              node: '{' | text: '{' | range: <Point row=139, column=15> -> <Point row=139, column=16>
+              node: 'pair' | text: '"provider": self.config.pro...' | range: <Point row=140, column=12> -> <Point row=140, column=44>
+                node: 'string' | text: '"provider"' | range: <Point row=140, column=12> -> <Point row=140, column=22>
+                  node: 'string_start' | text: '"' | range: <Point row=140, column=12> -> <Point row=140, column=13>
+                  node: 'string_content' | text: 'provider' | range: <Point row=140, column=13> -> <Point row=140, column=21>
+                  node: 'string_end' | text: '"' | range: <Point row=140, column=21> -> <Point row=140, column=22>
+                node: ':' | text: ':' | range: <Point row=140, column=22> -> <Point row=140, column=23>
+                node: 'attribute' | text: 'self.config.provider' | range: <Point row=140, column=24> -> <Point row=140, column=44>
+                  node: 'attribute' | text: 'self.config' | range: <Point row=140, column=24> -> <Point row=140, column=35>
+                    node: 'identifier' | text: 'self' | range: <Point row=140, column=24> -> <Point row=140, column=28>
+                    node: '.' | text: '.' | range: <Point row=140, column=28> -> <Point row=140, column=29>
+                    node: 'identifier' | text: 'config' | range: <Point row=140, column=29> -> <Point row=140, column=35>
+                  node: '.' | text: '.' | range: <Point row=140, column=35> -> <Point row=140, column=36>
+                  node: 'identifier' | text: 'provider' | range: <Point row=140, column=36> -> <Point row=140, column=44>
+              node: ',' | text: ',' | range: <Point row=140, column=44> -> <Point row=140, column=45>
+              node: 'pair' | text: '"model": self.provider.mode...' | range: <Point row=141, column=12> -> <Point row=141, column=43>
+                node: 'string' | text: '"model"' | range: <Point row=141, column=12> -> <Point row=141, column=19>
+                  node: 'string_start' | text: '"' | range: <Point row=141, column=12> -> <Point row=141, column=13>
+                  node: 'string_content' | text: 'model' | range: <Point row=141, column=13> -> <Point row=141, column=18>
+                  node: 'string_end' | text: '"' | range: <Point row=141, column=18> -> <Point row=141, column=19>
+                node: ':' | text: ':' | range: <Point row=141, column=19> -> <Point row=141, column=20>
+                node: 'attribute' | text: 'self.provider.model_id' | range: <Point row=141, column=21> -> <Point row=141, column=43>
+                  node: 'attribute' | text: 'self.provider' | range: <Point row=141, column=21> -> <Point row=141, column=34>
+                    node: 'identifier' | text: 'self' | range: <Point row=141, column=21> -> <Point row=141, column=25>
+                    node: '.' | text: '.' | range: <Point row=141, column=25> -> <Point row=141, column=26>
+                    node: 'identifier' | text: 'provider' | range: <Point row=141, column=26> -> <Point row=141, column=34>
+                  node: '.' | text: '.' | range: <Point row=141, column=34> -> <Point row=141, column=35>
+                  node: 'identifier' | text: 'model_id' | range: <Point row=141, column=35> -> <Point row=141, column=43>
+              node: ',' | text: ',' | range: <Point row=141, column=43> -> <Point row=141, column=44>
+              node: 'pair' | text: '"embedding_dim": self.provi...' | range: <Point row=142, column=12> -> <Point row=142, column=46>
+                node: 'string' | text: '"embedding_dim"' | range: <Point row=142, column=12> -> <Point row=142, column=27>
+                  node: 'string_start' | text: '"' | range: <Point row=142, column=12> -> <Point row=142, column=13>
+                  node: 'string_content' | text: 'embedding_dim' | range: <Point row=142, column=13> -> <Point row=142, column=26>
+                  node: 'string_end' | text: '"' | range: <Point row=142, column=26> -> <Point row=142, column=27>
+                node: ':' | text: ':' | range: <Point row=142, column=27> -> <Point row=142, column=28>
+                node: 'attribute' | text: 'self.provider.dim' | range: <Point row=142, column=29> -> <Point row=142, column=46>
+                  node: 'attribute' | text: 'self.provider' | range: <Point row=142, column=29> -> <Point row=142, column=42>
+                    node: 'identifier' | text: 'self' | range: <Point row=142, column=29> -> <Point row=142, column=33>
+                    node: '.' | text: '.' | range: <Point row=142, column=33> -> <Point row=142, column=34>
+                    node: 'identifier' | text: 'provider' | range: <Point row=142, column=34> -> <Point row=142, column=42>
+                  node: '.' | text: '.' | range: <Point row=142, column=42> -> <Point row=142, column=43>
+                  node: 'identifier' | text: 'dim' | range: <Point row=142, column=43> -> <Point row=142, column=46>
+              node: ',' | text: ',' | range: <Point row=142, column=46> -> <Point row=142, column=47>
+              node: 'pair' | text: '"index_type": self.vectors....' | range: <Point row=143, column=12> -> <Point row=143, column=43>
+                node: 'string' | text: '"index_type"' | range: <Point row=143, column=12> -> <Point row=143, column=24>
+                  node: 'string_start' | text: '"' | range: <Point row=143, column=12> -> <Point row=143, column=13>
+                  node: 'string_content' | text: 'index_type' | range: <Point row=143, column=13> -> <Point row=143, column=23>
+                  node: 'string_end' | text: '"' | range: <Point row=143, column=23> -> <Point row=143, column=24>
+                node: ':' | text: ':' | range: <Point row=143, column=24> -> <Point row=143, column=25>
+                node: 'attribute' | text: 'self.vectors.kind' | range: <Point row=143, column=26> -> <Point row=143, column=43>
+                  node: 'attribute' | text: 'self.vectors' | range: <Point row=143, column=26> -> <Point row=143, column=38>
+                    node: 'identifier' | text: 'self' | range: <Point row=143, column=26> -> <Point row=143, column=30>
+                    node: '.' | text: '.' | range: <Point row=143, column=30> -> <Point row=143, column=31>
+                    node: 'identifier' | text: 'vectors' | range: <Point row=143, column=31> -> <Point row=143, column=38>
+                  node: '.' | text: '.' | range: <Point row=143, column=38> -> <Point row=143, column=39>
+                  node: 'identifier' | text: 'kind' | range: <Point row=143, column=39> -> <Point row=143, column=43>
+              node: ',' | text: ',' | range: <Point row=143, column=43> -> <Point row=143, column=44>
+              node: 'pair' | text: '"store_dir": str(self.confi...' | range: <Point row=144, column=12> -> <Point row=144, column=51>
+                node: 'string' | text: '"store_dir"' | range: <Point row=144, column=12> -> <Point row=144, column=23>
+                  node: 'string_start' | text: '"' | range: <Point row=144, column=12> -> <Point row=144, column=13>
+                  node: 'string_content' | text: 'store_dir' | range: <Point row=144, column=13> -> <Point row=144, column=22>
+                  node: 'string_end' | text: '"' | range: <Point row=144, column=22> -> <Point row=144, column=23>
+                node: ':' | text: ':' | range: <Point row=144, column=23> -> <Point row=144, column=24>
+                node: 'call' | text: 'str(self.config.store_dir)' | range: <Point row=144, column=25> -> <Point row=144, column=51>
+                  node: 'identifier' | text: 'str' | range: <Point row=144, column=25> -> <Point row=144, column=28>
+                  node: 'argument_list' | text: '(self.config.store_dir)' | range: <Point row=144, column=28> -> <Point row=144, column=51>
+                    node: '(' | text: '(' | range: <Point row=144, column=28> -> <Point row=144, column=29>
+                    node: 'attribute' | text: 'self.config.store_dir' | range: <Point row=144, column=29> -> <Point row=144, column=50>
+                      node: 'attribute' | text: 'self.config' | range: <Point row=144, column=29> -> <Point row=144, column=40>
+                        node: 'identifier' | text: 'self' | range: <Point row=144, column=29> -> <Point row=144, column=33>
+                        node: '.' | text: '.' | range: <Point row=144, column=33> -> <Point row=144, column=34>
+                        node: 'identifier' | text: 'config' | range: <Point row=144, column=34> -> <Point row=144, column=40>
+                      node: '.' | text: '.' | range: <Point row=144, column=40> -> <Point row=144, column=41>
+                      node: 'identifier' | text: 'store_dir' | range: <Point row=144, column=41> -> <Point row=144, column=50>
+                    node: ')' | text: ')' | range: <Point row=144, column=50> -> <Point row=144, column=51>
+              node: ',' | text: ',' | range: <Point row=144, column=51> -> <Point row=144, column=52>
+              node: 'pair' | text: '"watched_dir": str(self.con...' | range: <Point row=145, column=12> -> <Point row=145, column=55>
+                node: 'string' | text: '"watched_dir"' | range: <Point row=145, column=12> -> <Point row=145, column=25>
+                  node: 'string_start' | text: '"' | range: <Point row=145, column=12> -> <Point row=145, column=13>
+                  node: 'string_content' | text: 'watched_dir' | range: <Point row=145, column=13> -> <Point row=145, column=24>
+                  node: 'string_end' | text: '"' | range: <Point row=145, column=24> -> <Point row=145, column=25>
+                node: ':' | text: ':' | range: <Point row=145, column=25> -> <Point row=145, column=26>
+                node: 'call' | text: 'str(self.config.watched_dir)' | range: <Point row=145, column=27> -> <Point row=145, column=55>
+                  node: 'identifier' | text: 'str' | range: <Point row=145, column=27> -> <Point row=145, column=30>
+                  node: 'argument_list' | text: '(self.config.watched_dir)' | range: <Point row=145, column=30> -> <Point row=145, column=55>
+                    node: '(' | text: '(' | range: <Point row=145, column=30> -> <Point row=145, column=31>
+                    node: 'attribute' | text: 'self.config.watched_dir' | range: <Point row=145, column=31> -> <Point row=145, column=54>
+                      node: 'attribute' | text: 'self.config' | range: <Point row=145, column=31> -> <Point row=145, column=42>
+                        node: 'identifier' | text: 'self' | range: <Point row=145, column=31> -> <Point row=145, column=35>
+                        node: '.' | text: '.' | range: <Point row=145, column=35> -> <Point row=145, column=36>
+                        node: 'identifier' | text: 'config' | range: <Point row=145, column=36> -> <Point row=145, column=42>
+                      node: '.' | text: '.' | range: <Point row=145, column=42> -> <Point row=145, column=43>
+                      node: 'identifier' | text: 'watched_dir' | range: <Point row=145, column=43> -> <Point row=145, column=54>
+                    node: ')' | text: ')' | range: <Point row=145, column=54> -> <Point row=145, column=55>
+              node: ',' | text: ',' | range: <Point row=145, column=55> -> <Point row=145, column=56>
+              node: 'pair' | text: '"total_files": stats.total_...' | range: <Point row=146, column=12> -> <Point row=146, column=44>
+                node: 'string' | text: '"total_files"' | range: <Point row=146, column=12> -> <Point row=146, column=25>
+                  node: 'string_start' | text: '"' | range: <Point row=146, column=12> -> <Point row=146, column=13>
+                  node: 'string_content' | text: 'total_files' | range: <Point row=146, column=13> -> <Point row=146, column=24>
+                  node: 'string_end' | text: '"' | range: <Point row=146, column=24> -> <Point row=146, column=25>
+                node: ':' | text: ':' | range: <Point row=146, column=25> -> <Point row=146, column=26>
+                node: 'attribute' | text: 'stats.total_files' | range: <Point row=146, column=27> -> <Point row=146, column=44>
+                  node: 'identifier' | text: 'stats' | range: <Point row=146, column=27> -> <Point row=146, column=32>
+                  node: '.' | text: '.' | range: <Point row=146, column=32> -> <Point row=146, column=33>
+                  node: 'identifier' | text: 'total_files' | range: <Point row=146, column=33> -> <Point row=146, column=44>
+              node: ',' | text: ',' | range: <Point row=146, column=44> -> <Point row=146, column=45>
+              node: 'pair' | text: '"total_chunks": stats.total...' | range: <Point row=147, column=12> -> <Point row=147, column=46>
+                node: 'string' | text: '"total_chunks"' | range: <Point row=147, column=12> -> <Point row=147, column=26>
+                  node: 'string_start' | text: '"' | range: <Point row=147, column=12> -> <Point row=147, column=13>
+                  node: 'string_content' | text: 'total_chunks' | range: <Point row=147, column=13> -> <Point row=147, column=25>
+                  node: 'string_end' | text: '"' | range: <Point row=147, column=25> -> <Point row=147, column=26>
+                node: ':' | text: ':' | range: <Point row=147, column=26> -> <Point row=147, column=27>
+                node: 'attribute' | text: 'stats.total_chunks' | range: <Point row=147, column=28> -> <Point row=147, column=46>
+                  node: 'identifier' | text: 'stats' | range: <Point row=147, column=28> -> <Point row=147, column=33>
+                  node: '.' | text: '.' | range: <Point row=147, column=33> -> <Point row=147, column=34>
+                  node: 'identifier' | text: 'total_chunks' | range: <Point row=147, column=34> -> <Point row=147, column=46>
+              node: ',' | text: ',' | range: <Point row=147, column=46> -> <Point row=147, column=47>
+              node: 'pair' | text: '"vectors": self.vectors.ntotal' | range: <Point row=148, column=12> -> <Point row=148, column=42>
+                node: 'string' | text: '"vectors"' | range: <Point row=148, column=12> -> <Point row=148, column=21>
+                  node: 'string_start' | text: '"' | range: <Point row=148, column=12> -> <Point row=148, column=13>
+                  node: 'string_content' | text: 'vectors' | range: <Point row=148, column=13> -> <Point row=148, column=20>
+                  node: 'string_end' | text: '"' | range: <Point row=148, column=20> -> <Point row=148, column=21>
+                node: ':' | text: ':' | range: <Point row=148, column=21> -> <Point row=148, column=22>
+                node: 'attribute' | text: 'self.vectors.ntotal' | range: <Point row=148, column=23> -> <Point row=148, column=42>
+                  node: 'attribute' | text: 'self.vectors' | range: <Point row=148, column=23> -> <Point row=148, column=35>
+                    node: 'identifier' | text: 'self' | range: <Point row=148, column=23> -> <Point row=148, column=27>
+                    node: '.' | text: '.' | range: <Point row=148, column=27> -> <Point row=148, column=28>
+                    node: 'identifier' | text: 'vectors' | range: <Point row=148, column=28> -> <Point row=148, column=35>
+                  node: '.' | text: '.' | range: <Point row=148, column=35> -> <Point row=148, column=36>
+                  node: 'identifier' | text: 'ntotal' | range: <Point row=148, column=36> -> <Point row=148, column=42>
+              node: ',' | text: ',' | range: <Point row=148, column=42> -> <Point row=148, column=43>
+              node: '}' | text: '}' | range: <Point row=149, column=8> -> <Point row=149, column=9>
+      node: 'function_definition' | text: 'def close(self) -> None:\n...' | range: <Point row=151, column=4> -> <Point row=154, column=30>
+        node: 'def' | text: 'def' | range: <Point row=151, column=4> -> <Point row=151, column=7>
+        node: 'identifier' | text: 'close' | range: <Point row=151, column=8> -> <Point row=151, column=13>
+        node: 'parameters' | text: '(self)' | range: <Point row=151, column=13> -> <Point row=151, column=19>
+          node: '(' | text: '(' | range: <Point row=151, column=13> -> <Point row=151, column=14>
+          node: 'identifier' | text: 'self' | range: <Point row=151, column=14> -> <Point row=151, column=18>
+          node: ')' | text: ')' | range: <Point row=151, column=18> -> <Point row=151, column=19>
+        node: '->' | text: '->' | range: <Point row=151, column=20> -> <Point row=151, column=22>
+        node: 'type' | text: 'None' | range: <Point row=151, column=23> -> <Point row=151, column=27>
+          node: 'none' | text: 'None' | range: <Point row=151, column=23> -> <Point row=151, column=27>
+        node: ':' | text: ':' | range: <Point row=151, column=27> -> <Point row=151, column=28>
+        node: 'block' | text: 'if self._store is not None:...' | range: <Point row=152, column=8> -> <Point row=154, column=30>
+          node: 'if_statement' | text: 'if self._store is not None:...' | range: <Point row=152, column=8> -> <Point row=154, column=30>
+            node: 'if' | text: 'if' | range: <Point row=152, column=8> -> <Point row=152, column=10>
+            node: 'comparison_operator' | text: 'self._store is not None' | range: <Point row=152, column=11> -> <Point row=152, column=34>
+              node: 'attribute' | text: 'self._store' | range: <Point row=152, column=11> -> <Point row=152, column=22>
+                node: 'identifier' | text: 'self' | range: <Point row=152, column=11> -> <Point row=152, column=15>
+                node: '.' | text: '.' | range: <Point row=152, column=15> -> <Point row=152, column=16>
+                node: 'identifier' | text: '_store' | range: <Point row=152, column=16> -> <Point row=152, column=22>
+              node: 'is not' | text: 'is not' | range: <Point row=152, column=23> -> <Point row=152, column=29>
+                node: 'is' | text: 'is' | range: <Point row=152, column=23> -> <Point row=152, column=25>
+                node: 'not' | text: 'not' | range: <Point row=152, column=26> -> <Point row=152, column=29>
+              node: 'none' | text: 'None' | range: <Point row=152, column=30> -> <Point row=152, column=34>
+            node: ':' | text: ':' | range: <Point row=152, column=34> -> <Point row=152, column=35>
+            node: 'block' | text: 'self._store.close()\n     ...' | range: <Point row=153, column=12> -> <Point row=154, column=30>
+              node: 'expression_statement' | text: 'self._store.close()' | range: <Point row=153, column=12> -> <Point row=153, column=31>
+                node: 'call' | text: 'self._store.close()' | range: <Point row=153, column=12> -> <Point row=153, column=31>
+                  node: 'attribute' | text: 'self._store.close' | range: <Point row=153, column=12> -> <Point row=153, column=29>
+                    node: 'attribute' | text: 'self._store' | range: <Point row=153, column=12> -> <Point row=153, column=23>
+                      node: 'identifier' | text: 'self' | range: <Point row=153, column=12> -> <Point row=153, column=16>
+                      node: '.' | text: '.' | range: <Point row=153, column=16> -> <Point row=153, column=17>
+                      node: 'identifier' | text: '_store' | range: <Point row=153, column=17> -> <Point row=153, column=23>
+                    node: '.' | text: '.' | range: <Point row=153, column=23> -> <Point row=153, column=24>
+                    node: 'identifier' | text: 'close' | range: <Point row=153, column=24> -> <Point row=153, column=29>
+                  node: 'argument_list' | text: '()' | range: <Point row=153, column=29> -> <Point row=153, column=31>
+                    node: '(' | text: '(' | range: <Point row=153, column=29> -> <Point row=153, column=30>
+                    node: ')' | text: ')' | range: <Point row=153, column=30> -> <Point row=153, column=31>
+              node: 'expression_statement' | text: 'self._store = None' | range: <Point row=154, column=12> -> <Point row=154, column=30>
+                node: 'assignment' | text: 'self._store = None' | range: <Point row=154, column=12> -> <Point row=154, column=30>
+                  node: 'attribute' | text: 'self._store' | range: <Point row=154, column=12> -> <Point row=154, column=23>
+                    node: 'identifier' | text: 'self' | range: <Point row=154, column=12> -> <Point row=154, column=16>
+                    node: '.' | text: '.' | range: <Point row=154, column=16> -> <Point row=154, column=17>
+                    node: 'identifier' | text: '_store' | range: <Point row=154, column=17> -> <Point row=154, column=23>
+                  node: '=' | text: '=' | range: <Point row=154, column=24> -> <Point row=154, column=25>
+                  node: 'none' | text: 'None' | range: <Point row=154, column=26> -> <Point row=154, column=30>
